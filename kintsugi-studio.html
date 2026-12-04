@@ -207,6 +207,8 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
  table.t tr.total{background:#14110b}
  table.t tr.us{background:linear-gradient(100deg,var(--gold),var(--gold2))}
  table.t tr.us td:last-child{grid-column:1/-1}
+ table.t.wo tr{grid-template-columns:1fr}
+ table.t.wo td{grid-column:1/-1}
 }
 .tnote{margin-top:12px;color:var(--dim);font:500 12.5px var(--sans);max-width:860px;line-height:1.55}
 
@@ -214,6 +216,7 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
 .checkpoint li{counter-increment:c;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:14px 4px;border-bottom:1px solid #221d13;font:500 16px/1.5 var(--sans);color:var(--ink)}
 .checkpoint li:last-child{border:0}
 .checkpoint li::before{content:counter(c);font:400 26px/1 var(--serif);font-style:italic;color:var(--gold);padding-top:3px}
+table.t.wo td:last-child{color:var(--gold2)}
 .sub-h{font:700 clamp(24px,3.6vw,36px)/1.1 var(--sans);letter-spacing:-.03em;margin-top:80px}
 .sub-h + .lead{margin-top:12px}
 </style>
@@ -228,9 +231,11 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
    <a href="#connects">How it connects</a>
    <a href="#intelligence">The intelligence</a>
    <a href="#care">Duty of care</a>
+   <a href="#without">Why it matters</a>
    <a href="#market">The market</a>
    <a href="#engineering">Engineering</a>
    <a href="#journey">The build</a>
+   <a href="#me">The skills</a>
    <a class="pill" href="mailto:hello@baileycode.com?subject=Kintsugi%20Studio">Get in touch</a>
  </div>
 </div></nav>
@@ -422,11 +427,38 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
  </div>
 </section>
 
-<!-- 06 KH -->
-<section class="pad" id="tailored">
+<!-- 06 WITHOUT -->
+<section class="pad" id="without">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">06 · Built around one organisation</span>
+    <span class="eyebrow">06 · Why it matters</span>
+    <h2 class="big" style="margin:16px 0 18px">What goes wrong<br><span class="serif gold">without it.</span></h2>
+    <p class="lead">Point any AI tool at someone's story of their worst moment and ask it for content that performs, and it will happily oblige. These are the failures I designed Studio to make impossible, or at least never silent.</p>
+  </div>
+  <div class="tbl-wrap rv" style="--d:.1s">
+    <table class="t wo">
+      <thead><tr><th>Without governance</th><th>The harm</th><th>What Studio does instead</th></tr></thead>
+      <tbody>
+        <tr><td>AI writes a clickable headline from the hardest part of someone's life</td><td>A person's worst moment becomes bait. Suicide-led headlines also go against Australia's safe reporting guidance.</td><td>Hard words kept out of titles, thumbnails, tags and keywords. Strengths first, by rule.</td></tr>
+        <tr><td>AI "improves" the story</td><td>Invented or embellished details put words in a real person's mouth, about their own trauma.</td><td>AI never invents or alters the hero. Their recorded words are the source of truth.</td></tr>
+        <tr><td>A Short is cut from the most dramatic 30 seconds</td><td>Trauma stripped of its context and its recovery, played on repeat to strangers.</td><td>Shorts only from moments a person has approved.</td></tr>
+        <tr><td>Sensitive content goes out with no warning</td><td>A listener who is struggling hears it unprepared, with nowhere to turn.</td><td>Six themes detected from the words. Content warning, Lifeline 13 11 14 and human review, every time.</td></tr>
+        <tr><td>A storyteller asks to withdraw, and clips keep posting</td><td>Broken trust, distress for the person, and real legal and reputational exposure.</td><td>Withdrawal stops publishing everywhere at once, and the trail is kept.</td></tr>
+        <tr><td>The person is described wrongly</td><td>Wrong pronouns or labels tell someone their identity didn't matter.</td><td>One pronoun field every AI writer reads, and a check that holds wrong copy.</td></tr>
+        <tr><td>Platforms add their own AI on top</td><td>Auto-tags and auto-dubbing can mislabel a sensitive story or put it in another voice.</td><td>Release checks on sensitive episodes before they go out.</td></tr>
+        <tr><td>Nobody can say who approved what</td><td>When a funder, board or regulator asks, there's no answer.</td><td>A named reviewer owns every output, and every AI call is logged.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="loop rv"><b>The point:</b> a charity built on trust can lose it with one viral post. The safest AI isn't the one that's switched off. It's the one built by someone who saw these failures coming and designed them out before the first line of code.</p>
+ </div>
+</section>
+
+<!-- 06 KH -->
+<section class="pad alt" id="tailored">
+ <div class="wrap">
+  <div class="rv" style="max-width:860px">
+    <span class="eyebrow">07 · Built around one organisation</span>
     <h2 class="big" style="margin:16px 0 18px">Tailored to Kintsugi Heroes,<br><span class="serif gold">down to the detail.</span></h2>
     <p class="lead">Studio isn't generic software with a logo on it. It follows the way this charity actually works, and the people it actually serves.</p>
   </div>
@@ -450,10 +482,10 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
 </section>
 
 <!-- 07 MARKET -->
-<section class="pad alt" id="market">
+<section class="pad" id="market">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">07 · What's out there</span>
+    <span class="eyebrow">08 · What's out there</span>
     <h2 class="big" style="margin:16px 0 18px">Nothing on the market<br><span class="serif gold">does this whole job.</span></h2>
     <p class="lead">I looked. The closest you can get is seven separate tools, each doing one slice, none of them built around care for the storyteller.</p>
   </div>
@@ -498,10 +530,10 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
 </section>
 
 <!-- 08 ENGINEERING -->
-<section class="pad" id="engineering">
+<section class="pad alt" id="engineering">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">08 · How it's engineered</span>
+    <span class="eyebrow">09 · How it's engineered</span>
     <h2 class="big" style="margin:16px 0 18px">Real software,<br><span class="serif gold">real practice.</span></h2>
     <p class="lead">A typed, tested, monitored web app with a proper path to production. Every change goes through the same gate.</p>
   </div>
@@ -535,10 +567,10 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
 </section>
 
 <!-- 09 JOURNEY -->
-<section class="pad alt" id="journey">
+<section class="pad" id="journey">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">09 · From nothing</span>
+    <span class="eyebrow">10 · From nothing</span>
     <h2 class="big" style="margin:16px 0 18px">No computer science degree.<br><span class="serif gold">No bootcamp. Just the work.</span></h2>
     <p class="lead">I taught myself every part of this because the next part of the build needed it.</p>
   </div>
@@ -567,12 +599,25 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
 </section>
 
 <!-- 10 ME -->
-<section class="pad" id="me">
+<section class="pad alt" id="me">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">10 · What this says about me</span>
-    <h2 class="big" style="margin:16px 0 18px">A builder<br><span class="serif gold">who finishes things.</span></h2>
-    <p class="lead">Tech was never on my radar. Teaching myself to build Studio changed that, and it's now my main focus.</p>
+    <span class="eyebrow">11 · What it shows about the builder</span>
+    <h2 class="big" style="margin:16px 0 18px">Not just someone<br><span class="serif gold">who can prompt an AI.</span></h2>
+    <p class="lead">Anyone can get AI to write code now. Studio shows something harder: seeing a whole organisation end to end, knowing where the risk lives, and designing a system that is safe by default for the people with the most to lose.</p>
+  </div>
+  <div class="formats rv" style="--d:.1s">
+    <div class="card fmt"><span class="rk">Systems thinking</span><b>I see the whole workflow</b><p>From a signed release form to a grant report, I mapped how every team, tool and record connects, then built one system where each step hands the next what it needs.</p></div>
+    <div class="card fmt"><span class="rk">Risk foresight</span><b>I see what could go wrong, before it does</b><p>The failures above were designed out before they happened, not patched after a complaint. That's the difference between using AI and being trusted with it.</p></div>
+    <div class="card fmt"><span class="rk">Policy into code</span><b>I turn principles into rules a machine enforces</b><p>Trauma-informed frameworks, safe reporting guidance and AI ethics principles, translated into written standards and then into checks the software runs on every output.</p></div>
+    <div class="card fmt"><span class="rk">Human-centred design</span><b>I design for the person on the other end</b><p>The storyteller, the struggling listener and the volunteer who's nervous about breaking something. Each one shaped real features.</p></div>
+    <div class="card fmt"><span class="rk">Architecture and integration</span><b>I make separate systems work as one</b><p>Salesforce, Google, YouTube, Captivate, social platforms and AI, with clear rules for which system is the record of truth and how differences settle.</p></div>
+    <div class="card fmt"><span class="rk">Delivery</span><b>I ship, and keep shipping</b><p>A blank page to a live operating system in 199 days, through 2,027 reviewed changes, while doing the production job it was built for.</p></div>
+  </div>
+
+  <div class="two-cards">
+    <div class="card std rv"><span class="id">My point of difference</span><h3>I've stood where the storyteller stands</h3><p>My own story includes hard years and a long road to recovery, so I know what's at stake when someone hands over theirs. I've worked in disability support, I hold a Graduate Certificate of Counselling, and I produce the stories Studio carries. So when I build with AI, I'm not only asking "can it do this?". I'm asking "who could this hurt, and how do I make sure it doesn't?"</p></div>
+    <div class="card std rv" style="--d:.1s"><span class="id">What that's worth to an employer</span><h3>Safe AI for any organisation where people matter</h3><p>Health, community services, disability, education, government, or any business whose customers trust it with something personal. I bring the builder's skills, and the judgement about where AI belongs, where it needs a person, and where it should never go.</p></div>
   </div>
   <div class="ba">
     <div class="card after rv"><span class="k">What I bring</span>
@@ -599,7 +644,7 @@ table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var
 </section>
 
 <!-- QUOTE -->
-<section class="pad pull alt" id="quote">
+<section class="pad pull" id="quote">
  <div class="wrap">
   <div class="rv">
     <q>I've spent years on the receiving end of systems that weren't built for the people using them. <em>Kintsugi Studio is what happens when the person who builds the thing has done the work the thing is for.</em></q>
