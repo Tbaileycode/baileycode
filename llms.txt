@@ -13,6 +13,9 @@
 - [NDIS terms in plain English](https://baileycode.com/ndis-plain-english)
 - [Melbourne summer outings guide](https://baileycode.com/summer-outings-guide): free and paid summer outings in Melbourne and Geelong for people with disability, with concession prices, Companion Card, sensory-friendly sessions and wheelchair access.
 
+## Portfolio
+- [Kintsugi Studio case study](https://baileycode.com/kintsugi-studio): a full-stack, AI-native production platform Tony designed and built from nothing for a not-for-profit podcast network (Next.js, TypeScript, Supabase, Anthropic API), running in production.
+
 ## About
 - Founder: Tony Bailey, Melbourne. Graduate Certificate of Counselling (Torrens University Australia), Masters of Counselling in progress.
 - Podcast: Fall From Grace (https://fallfromgrace.riverside.com/)
