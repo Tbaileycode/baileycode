@@ -180,6 +180,7 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
    <a href="#built">What I built</a>
    <a href="#engineering">Engineering</a>
    <a href="#ai">AI</a>
+   <a href="#work">The work</a>
    <a href="#safety">Safety</a>
    <a href="#today">Today</a>
    <a href="#me">About me</a>
@@ -203,7 +204,7 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
     <div class="cred"><small>Role</small><b>Sole designer and builder</b></div>
     <div class="cred"><small>Built</small><b>20 May 2026 to now</b></div>
     <div class="cred"><small>Status</small><b>Live in production</b></div>
-    <div class="cred"><small>Looking for</small><b>Junior AI developer role</b></div>
+    <div class="cred"><small>Looking for</small><b>Junior AI engineer role</b></div>
   </div>
  </div>
  <div class="scrollcue" aria-hidden="true"></div>
@@ -285,7 +286,11 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
     </div>
     <span class="stack-label">AI</span>
     <div class="stack">
-      <span class="chip g">Anthropic API</span><span class="chip">Claude Code</span><span class="chip">Prompt design</span><span class="chip">Output checks</span><span class="chip">Cost logging</span>
+      <span class="chip g">Anthropic API</span><span class="chip">Claude Code</span><span class="chip">AI agents</span><span class="chip">Prompt design</span><span class="chip">Prompt caching</span><span class="chip">Output checks</span><span class="chip">Cost logging</span>
+    </div>
+    <span class="stack-label">Python</span>
+    <div class="stack">
+      <span class="chip g">Python</span><span class="chip">Clip CLI</span><span class="chip">Modal render worker</span>
     </div>
     <span class="stack-label">Quality and operations</span>
     <div class="stack">
@@ -344,11 +349,30 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
  </div>
 </section>
 
-<!-- 05 SAFETY -->
-<section class="pad alt" id="safety">
+<!-- 05 THE WORK, MAPPED -->
+<section class="pad alt" id="work">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">05 · Safety by design</span>
+    <span class="eyebrow">05 · The work of a junior AI engineer</span>
+    <h2 class="big" style="margin:16px 0 18px">Agents, knowledge,<br><span class="serif gold">integration, measurement.</span></h2>
+    <p class="lead">What an AI engineering team does day to day, and where I've already done it in Studio.</p>
+  </div>
+  <div class="formats rv" style="--d:.1s">
+    <div class="card fmt"><span class="rk">Agents and automated processes</span><b>AI that does real work, with a person in the loop</b><p>A Head of Social agent drafts posts as proposals for review, tracks each post's results and runs safety checks. Volunteer onboarding runs chase their own next steps, and 39 scheduled jobs run day and night.</p></div>
+    <div class="card fmt"><span class="rk">Data and documents into knowledge</span><b>Making a library AI and people can use</b><p>3.8 million words of transcript made searchable with Postgres full-text and trigram search, 3,570 tagged quotes, chapters for 388 episodes, 506 past grant answers ready to reuse, and a Help button that answers only from the handbook.</p></div>
+    <div class="card fmt"><span class="rk">Integration</span><b>AI inside the tools teams already use</b><p>Studio reads and writes Salesforce, Google Drive and Docs, YouTube, Captivate, LinkedIn and TikTok, so AI output lands where the work already happens instead of in another tab.</p></div>
+    <div class="card fmt"><span class="rk">Testing and measuring AI output</span><b>Knowing what works, in numbers</b><p>Rule-based checks on every AI output (670 so far, 96% passing first time, the rest flagged with reasons), a pronoun check that holds wrong copy, and every one of 14,350 AI calls logged with its cost, with prompt caching on every call.</p></div>
+    <div class="card fmt"><span class="rk">Working with the people who use it</span><b>Rolling out, refining, improving</b><p>I'm the Production Manager as well as the builder. I onboard team members one by one, ask them for feedback inside the app, and turn what they say into the next change.</p></div>
+    <div class="card fmt"><span class="rk">Cloud and code</span><b>Honest about Azure</b><p>Not Azure yet. I've shipped on Vercel (Sydney region), Supabase Postgres, Cloudflare, a Modal worker for video rendering and GitHub Actions, with Python for the clip tool and render worker. The cloud concepts carry over, and Azure is next on my list.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 05 SAFETY -->
+<section class="pad" id="safety">
+ <div class="wrap">
+  <div class="rv" style="max-width:860px">
+    <span class="eyebrow">06 · Safety by design</span>
     <h2 class="big" style="margin:16px 0 18px">AI assists.<br><span class="serif gold">Humans decide.</span></h2>
     <p class="lead">The app handles people's stories of trauma and recovery, so safety isn't a policy someone has to remember. It's enforced in code, governed by two written standards built on recognised frameworks.</p>
   </div>
@@ -376,10 +400,10 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
 </section>
 
 <!-- 06 TODAY -->
-<section class="pad" id="today">
+<section class="pad alt" id="today">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">06 · Where it stands today</span>
+    <span class="eyebrow">07 · Where it stands today</span>
     <h2 class="big" style="margin:16px 0 18px">199 days in.<br><span class="serif gold">Still shipping every day.</span></h2>
     <p class="lead">348 changes merged in the fortnight to 4 December. A few of them:</p>
   </div>
@@ -402,10 +426,10 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
 </section>
 
 <!-- 07 TRAINING -->
-<section class="pad alt" id="training">
+<section class="pad" id="training">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">07 · How I taught myself</span>
+    <span class="eyebrow">08 · How I taught myself</span>
     <h2 class="big" style="margin:16px 0 18px">No computer science degree.<br><span class="serif gold">No bootcamp. Just the work.</span></h2>
     <p class="lead">Every capability below was learned because the next part of the build needed it.</p>
   </div>
@@ -437,10 +461,10 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
 </section>
 
 <!-- 08 ABOUT ME -->
-<section class="pad" id="me">
+<section class="pad alt" id="me">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">08 · What I'd bring to a team</span>
+    <span class="eyebrow">09 · What I'd bring to a team</span>
     <h2 class="big" style="margin:16px 0 18px">A builder<br><span class="serif gold">who finishes things.</span></h2>
     <p class="lead">Tech was never on my radar. Teaching myself to build Studio changed that, and it's now my main focus.</p>
   </div>
@@ -451,18 +475,20 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
         <li>Shipping a real product end to end, from idea to production users</li>
         <li>Turning messy, human workflows into clear specs and data models</li>
         <li>Working fluently with AI coding tools, with review and testing built in</li>
+        <li>Reading code and judging whether AI output is right</li>
         <li>Debugging live systems and integrations calmly</li>
         <li>Safety, privacy and accessibility thinking from day one</li>
-        <li>Years of explaining complex things in plain English to people under pressure</li>
+        <li>Strong communication: years of asking the right questions and explaining things plainly to people under pressure</li>
       </ul>
     </div>
     <div class="card rv" style="--d:.1s">
       <span class="k">What I want to grow</span>
       <ul class="ticks">
-        <li>Computer science fundamentals and writing more code by hand</li>
+        <li>Computer science fundamentals and writing more Python by hand</li>
         <li>System design for larger scale and larger teams</li>
         <li>Code review as part of an engineering team, not only with AI</li>
-        <li>Testing strategy, evaluation of AI outputs and production AI patterns</li>
+        <li>Formal evals, retrieval with embeddings, and agent patterns at scale</li>
+        <li>Azure and its AI services</li>
         <li>Learning from senior engineers on a real team</li>
       </ul>
     </div>
@@ -472,7 +498,7 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
 </section>
 
 <!-- QUOTE -->
-<section class="pad pull alt" id="quote">
+<section class="pad pull" id="quote">
  <div class="wrap">
   <div class="rv">
     <q>I've spent years on the receiving end of systems that weren't built for the people using them. <em>Kintsugi Studio is what happens when the person who builds the thing has done the work the thing is for.</em></q>
