@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kintsugi Studio: a self-taught developer's portfolio | Tony Bailey</title>
-<meta name="description" content="Portfolio case study by Tony Bailey, self-taught developer. Kintsugi Studio is a full-stack, AI-native production platform he taught himself to build from nothing in 199 days and running in production: Next.js, TypeScript, Supabase, the Anthropic API and 2,027 reviewed changes.">
+<title>Kintsugi Studio: the operating system I built for a not-for-profit | Tony Bailey</title>
+<meta name="description" content="Kintsugi Studio, designed and built from nothing by self-taught developer Tony Bailey: a full AI-native operating system for a not-for-profit storytelling charity, with trauma-informed AI governance enforced in code. Next.js, TypeScript, Supabase, Anthropic API.">
 <link rel="canonical" href="https://baileycode.com/kintsugi-studio">
-<meta property="og:title" content="Kintsugi Studio: a self-taught developer's portfolio | Tony Bailey">
-<meta property="og:description" content="A full-stack, AI-native production platform built from nothing in 199 days and running in production every day.">
+<meta property="og:title" content="Kintsugi Studio: the operating system I built for a not-for-profit | Tony Bailey">
+<meta property="og:description" content="A full AI-native operating system for a not-for-profit, designed and built from nothing, with duty of care enforced in code.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://baileycode.com/kintsugi-studio">
 <meta property="og:site_name" content="Bailey Code">
@@ -169,6 +169,53 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
  .js .rv{opacity:1;transform:none}
  .core{animation:none}
 }
+
+/* ---- pitch additions ---- */
+.os{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:44px}
+.os .card{display:grid;gap:10px;align-content:start}
+.os .grp{font:800 13px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.os h3{font:700 21px/1.2 var(--sans);letter-spacing:-.02em}
+.os p{color:var(--mute);font-size:14.5px;line-height:1.5}
+.parts{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.parts span{border:1px solid var(--line);background:#120f0a;border-radius:999px;padding:5px 11px;font:500 12.5px var(--sans);color:var(--ink)}
+
+.journey{list-style:none;margin:48px 0 0;padding:0;position:relative}
+.journey::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),var(--gold3) 85%,transparent)}
+.journey li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:0 0 30px}
+.journey li:last-child{padding-bottom:0}
+.journey .dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--gold);font:700 15px var(--sans);color:var(--gold);position:relative;z-index:1;box-shadow:0 0 18px rgba(232,176,75,.25)}
+.journey h3{font:700 19px/1.25 var(--sans);letter-spacing:-.015em;padding-top:9px}
+.journey p{color:var(--mute);font-size:15px;line-height:1.5;margin-top:6px;max-width:720px}
+.sys{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.sys span{font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(232,176,75,.10);color:var(--gold2);border:1px solid rgba(232,176,75,.22)}
+.loop{margin-top:34px;border:1px dashed var(--gold3);border-radius:18px;padding:18px 20px;color:var(--ink);font-size:15.5px;max-width:860px}
+.loop b{color:var(--gold)}
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:20px;margin-top:36px;background:#0f0c08}
+table.t{width:100%;border-collapse:collapse;min-width:640px;font-size:14.5px}
+table.t th{text-align:left;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding:14px 16px;border-bottom:1px solid var(--line);background:#14110b}
+table.t td{padding:13px 16px;border-bottom:1px solid #1f1a12;vertical-align:top;color:var(--mute)}
+table.t td:first-child{color:var(--ink);font-weight:600}
+table.t tr.total td{color:var(--ink);background:#14110b;font-weight:600}
+table.t tr.us td{color:#1a1205;background:linear-gradient(100deg,var(--gold),var(--gold2));font-weight:700;border-bottom:0}
+@media(max-width:600px){
+ table.t{min-width:0}
+ table.t thead{display:none}
+ table.t tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 14px;border-bottom:1px solid #1f1a12}
+ table.t td{padding:0;border:0;background:none!important}
+ table.t td:first-child{grid-column:1/-1}
+ table.t tr.total{background:#14110b}
+ table.t tr.us{background:linear-gradient(100deg,var(--gold),var(--gold2))}
+ table.t tr.us td:last-child{grid-column:1/-1}
+}
+.tnote{margin-top:12px;color:var(--dim);font:500 12.5px var(--sans);max-width:860px;line-height:1.55}
+
+.checkpoint{counter-reset:c;list-style:none;margin:28px 0 0;padding:0;display:grid}
+.checkpoint li{counter-increment:c;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:14px 4px;border-bottom:1px solid #221d13;font:500 16px/1.5 var(--sans);color:var(--ink)}
+.checkpoint li:last-child{border:0}
+.checkpoint li::before{content:counter(c);font:400 26px/1 var(--serif);font-style:italic;color:var(--gold);padding-top:3px}
+.sub-h{font:700 clamp(24px,3.6vw,36px)/1.1 var(--sans);letter-spacing:-.03em;margin-top:80px}
+.sub-h + .lead{margin-top:12px}
 </style>
 </head>
 <body>
@@ -176,15 +223,15 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
 <nav class="top" aria-label="Page"><div class="wrap in">
  <a class="logo" href="/"><i></i>Tony Bailey <small>· portfolio</small></a>
  <div class="links">
-   <a href="#problem">The problem</a>
-   <a href="#built">What I built</a>
+   <a href="#start">The start</a>
+   <a href="#os">The system</a>
+   <a href="#connects">How it connects</a>
+   <a href="#intelligence">The intelligence</a>
+   <a href="#care">Duty of care</a>
+   <a href="#market">The market</a>
    <a href="#engineering">Engineering</a>
-   <a href="#ai">AI</a>
-   <a href="#work">The work</a>
-   <a href="#safety">Safety</a>
-   <a href="#today">Today</a>
-   <a href="#me">About me</a>
-   <a class="pill" href="mailto:hello@baileycode.com?subject=Kintsugi%20Studio%20portfolio">Get in touch</a>
+   <a href="#journey">The build</a>
+   <a class="pill" href="mailto:hello@baileycode.com?subject=Kintsugi%20Studio">Get in touch</a>
  </div>
 </div></nav>
 
@@ -192,261 +239,320 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
  <canvas id="dust" aria-hidden="true"></canvas>
  <div class="core" aria-hidden="true"></div>
  <div class="hero-copy">
-  <span class="eyebrow">Self-taught developer · Tony Bailey</span>
+  <span class="eyebrow">Designed and built by Tony Bailey</span>
   <h1><span class="gold">Kintsugi</span><br>Studio</h1>
-  <p class="tag">Self-taught. Built from a blank page. Running in production.</p>
-  <p class="sub">Software was never on my radar. I taught myself by building this: a full-stack, AI-native platform for a national not-for-profit podcast network. 199 days, 2,027 reviewed changes, used every day.</p>
+  <p class="tag">The operating system for a not-for-profit. Built from nothing.</p>
+  <p class="sub">Kintsugi Heroes helps people tell the stories they need to share. Kintsugi Studio is the platform I designed and built, alone and self-taught, that runs that work from first contact with a storyteller to the grant report that funds the next story. With duty of care written into the code.</p>
   <div class="cta">
-    <a class="btn g" href="#built">See what I built</a>
-    <a class="btn" href="#engineering">How it's engineered</a>
+    <a class="btn g" href="#os">See the system</a>
+    <a class="btn" href="#connects">See how it connects</a>
   </div>
   <div class="credits-row">
     <div class="cred"><small>Role</small><b>Sole designer and builder</b></div>
+    <div class="cred"><small>Built for</small><b>Kintsugi Heroes</b></div>
     <div class="cred"><small>Built</small><b>20 May 2026 to now</b></div>
-    <div class="cred"><small>Status</small><b>Live in production</b></div>
-    <div class="cred"><small>Looking for</small><b>Junior AI engineer role</b></div>
+    <div class="cred"><small>Status</small><b>Live, in daily use</b></div>
   </div>
  </div>
  <div class="scrollcue" aria-hidden="true"></div>
 </header>
 
-<!-- 01 PROBLEM -->
-<section class="pad alt" id="problem">
+<!-- 01 START -->
+<section class="pad alt" id="start">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">01 · The problem</span>
-    <h2 class="big" style="margin:16px 0 18px">From ten Google Docs<br><span class="serif gold">to one production platform.</span></h2>
-    <p class="lead">When I took on the Production Manager role at Kintsugi Heroes in March 2026, this was the system. Not a system, a folder. Nobody asked me to build software. I saw the gap and taught myself to close it.</p>
+    <span class="eyebrow">01 · Where it started</span>
+    <h2 class="big" style="margin:16px 0 18px">From ten Google Docs<br><span class="serif gold">to one operating system.</span></h2>
+    <p class="lead">When I took on the Production Manager role at Kintsugi Heroes in March 2026, the whole system was a folder. Nobody asked me to build software. I saw what a volunteer-led charity was carrying by hand, and taught myself to build the thing that carries it instead.</p>
   </div>
   <div class="ba">
     <div class="card rv">
-      <span class="k">Before · What I was handed, March 2026</span>
+      <span class="k">Before · March 2026</span>
       <ul class="ticks">
-        <li>Ten numbered handover Google Docs</li>
-        <li>A workflows PDF and matching slide deck</li>
-        <li>Two handover videos totalling 2+ hours</li>
+        <li>Ten numbered handover Google Docs and two hours of handover video</li>
         <li>Episodes tracked across spreadsheets and a Notion board</li>
         <li>A separate login and routine for every platform</li>
-        <li>Every process living in its own document</li>
+        <li>Salesforce, Drive and the podcast host never talking to each other</li>
+        <li>Care for storytellers relying on people remembering</li>
+        <li>New volunteers onboarded by emailing them a link</li>
       </ul>
     </div>
     <div class="card after rv" style="--d:.1s">
-      <span class="k">After · Kintsugi Studio, live</span>
+      <span class="k">After · Kintsugi Studio, today</span>
       <ul class="ticks">
-        <li>Every episode a record, every stage a status</li>
-        <li>AI drafts the content pack, a person approves every word</li>
-        <li>Publishing to YouTube and the podcast apps from one place</li>
-        <li>Salesforce kept in step every night, no tidy-up left for a person</li>
-        <li>New volunteers onboarded by a guided run that chases its own next steps</li>
-        <li>Consent gates that stop publishing the moment a storyteller withdraws</li>
+        <li>One place for every story, every team and every step</li>
+        <li>Salesforce, Drive, YouTube, the podcast apps and social media wired together</li>
+        <li>AI drafting the heavy work, a person approving every word</li>
+        <li>Consent, sensitive themes and crisis support enforced in code</li>
+        <li>Volunteers onboarded by a guided run that chases its own next steps</li>
+        <li>567 episode records, 381 public story pages, 3.8 million words searchable</li>
       </ul>
     </div>
   </div>
  </div>
 </section>
 
-<!-- 02 WHAT I BUILT -->
-<section class="pad" id="built">
+<!-- 02 OS -->
+<section class="pad" id="os">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">02 · What I built</span>
-    <h2 class="big" style="margin:16px 0 18px">One app.<br><span class="serif gold">The whole workflow.</span></h2>
-    <p class="lead">Studio follows an episode from booking to release and beyond, and grew into the team's day-to-day workspace.</p>
+    <span class="eyebrow">02 · Not a podcast tool</span>
+    <h2 class="big" style="margin:16px 0 18px">A full operating system<br><span class="serif gold">for a charity.</span></h2>
+    <p class="lead">Podcast production is one part of it. Studio is where Kintsugi Heroes makes its stories, shares them, funds itself, looks after its people and governs its AI. Each person sees only what their role needs.</p>
   </div>
-  <div class="formats rv" style="--d:.1s">
-    <div class="card fmt"><span class="rk">Pipeline</span><b>Production board</b><p>567 episode records across 14 series, each moving through clear stages with an owner, deadlines and quality checks (1,223 run so far).</p></div>
-    <div class="card fmt"><span class="rk">AI</span><b>Content pack generator</b><p>Transcripts, show notes, titles, descriptions, chapters and social copy drafted from the recorded conversation, then reviewed by a person.</p></div>
-    <div class="card fmt"><span class="rk">Search</span><b>Story library</b><p>189 hours of conversation and 3.8 million words of transcript, full-text searchable, with 3,570 tagged quotes and theme sorting.</p></div>
-    <div class="card fmt"><span class="rk">Integrations</span><b>Publishing</b><p>Uploads to YouTube (scheduled, never live by accident) and pushes episodes to Captivate for Spotify and Apple, creating first time and updating after.</p></div>
-    <div class="card fmt"><span class="rk">Video</span><b>Shorts pipeline</b><p>Scores transcripts for strong moments, cuts and captions vertical clips on a separate render worker, and uploads them. 117 Shorts so far.</p></div>
-    <div class="card fmt"><span class="rk">Data sync</span><b>Nightly Salesforce sync</b><p>Reconciles episodes with the organisation's CRM by evidence-based rules, so differences settle themselves instead of becoming someone's task.</p></div>
-    <div class="card fmt"><span class="rk">People</span><b>Volunteer onboarding</b><p>Guided onboarding runs with role templates, owner checklists, one-tap Done emails, a daily check and self-healing when emails bounce.</p></div>
-    <div class="card fmt"><span class="rk">Public web</span><b>Stories website</b><p>381 story pages generated from the library and live on Google, with structured data so search engines can read them.</p></div>
+  <div class="os">
+    <div class="card rv"><span class="grp">Your space</span><h3>Each person's own desk</h3><p>A personal Today board showing only what needs them, their profile, their onboarding course, and their own wellbeing check-in.</p><div class="parts"><span>Today</span><span>Your dashboard</span><span>Onboarding</span><span>Wellbeing</span></div></div>
+    <div class="card rv" style="--d:.05s"><span class="grp">Make stories</span><h3>From storyteller to finished episode</h3><p>Who the heroes are, the series plan, bookings, a guided recording room for heroes, the episode board, and the AI content studio.</p><div class="parts"><span>Heroes</span><span>Series planning</span><span>Bookings</span><span>Recording Studio</span><span>Episodes</span><span>Content Studio</span></div></div>
+    <div class="card rv" style="--d:.1s"><span class="grp">Share stories</span><h3>Out to every platform</h3><p>Spotify and Apple Podcasts through Captivate, long-form video and Shorts on YouTube, with one shared release schedule.</p><div class="parts"><span>Spotify and Apple</span><span>YouTube</span><span>Shorts</span><span>Episode Schedule</span></div></div>
+    <div class="card rv"><span class="grp">Grow</span><h3>Learn, find, fund</h3><p>Insights from every platform, the searchable Kintsugi Library, what people are searching for, and a full grants and impact workspace.</p><div class="parts"><span>Insights</span><span>Repackage and Demand</span><span>Kintsugi Library</span><span>Funding and impact</span></div></div>
+    <div class="card rv" style="--d:.05s"><span class="grp">Team</span><h3>Run the organisation</h3><p>Team work hubs, the production manager's cockpit, a founder workspace, volunteer management, workshops, social and marketing, and webinars.</p><div class="parts"><span>The Hub</span><span>Production manager</span><span>Founder workspace</span><span>People</span><span>Workshops</span><span>Social and marketing</span><span>Webinars</span></div></div>
+    <div class="card rv" style="--d:.1s"><span class="grp">Admin and help</span><h3>Governed and documented</h3><p>Section-by-section access, every integration in one place, a docs library for IT review, an activity trail, and guides for every job.</p><div class="parts"><span>Access</span><span>Integrations</span><span>Docs</span><span>Activity</span><span>Guides</span></div></div>
   </div>
- </div>
-</section>
-
-<!-- 03 ENGINEERING -->
-<section class="pad alt" id="engineering">
- <div class="wrap">
-  <div class="rv" style="max-width:860px">
-    <span class="eyebrow">03 · How it's engineered</span>
-    <h2 class="big" style="margin:16px 0 18px">Real software,<br><span class="serif gold">real practice.</span></h2>
-    <p class="lead">A typed, tested, monitored web app with a proper path to production. Every change goes through the same gate.</p>
-  </div>
-
-  <div class="rv" style="--d:.1s">
-    <span class="stack-label">Front end and app</span>
-    <div class="stack">
-      <span class="chip g">Next.js 16</span><span class="chip g">React 19</span><span class="chip g">TypeScript</span><span class="chip">Tailwind CSS</span><span class="chip">Zod</span><span class="chip">Node 22</span>
-    </div>
-    <span class="stack-label">Data and back end</span>
-    <div class="stack">
-      <span class="chip g">Supabase</span><span class="chip g">Postgres</span><span class="chip">Row-level security</span><span class="chip">SQL migrations</span><span class="chip">API routes</span><span class="chip">Scheduled jobs</span>
-    </div>
-    <span class="stack-label">AI</span>
-    <div class="stack">
-      <span class="chip g">Anthropic API</span><span class="chip">Claude Code</span><span class="chip">AI agents</span><span class="chip">Prompt design</span><span class="chip">Prompt caching</span><span class="chip">Output checks</span><span class="chip">Cost logging</span>
-    </div>
-    <span class="stack-label">Python</span>
-    <div class="stack">
-      <span class="chip g">Python</span><span class="chip">Clip CLI</span><span class="chip">Modal render worker</span>
-    </div>
-    <span class="stack-label">Quality and operations</span>
-    <div class="stack">
-      <span class="chip g">GitHub Actions CI</span><span class="chip">Vitest</span><span class="chip">Playwright</span><span class="chip">axe accessibility</span><span class="chip">ESLint</span><span class="chip">Vercel</span><span class="chip">Sentry</span><span class="chip">PostHog</span>
-    </div>
-    <span class="stack-label">Integrations</span>
-    <div class="stack">
-      <span class="chip">YouTube Data API</span><span class="chip">Captivate API</span><span class="chip">Salesforce</span><span class="chip">Google Drive</span><span class="chip">LinkedIn API</span><span class="chip">TikTok API</span><span class="chip">Resend email</span>
-    </div>
-  </div>
-
-  <div class="rv" style="max-width:860px;margin-top:80px">
-    <span class="eyebrow">The path every change takes</span>
-    <h3 style="font:700 clamp(26px,4vw,40px)/1.08 var(--sans);letter-spacing:-.035em;margin-top:14px">2,027 changes,<br><span class="serif gold">all through the same gate.</span></h3>
-  </div>
-  <ol class="flow rv" style="--d:.1s">
-    <li><div>Write the spec first<span>What the change is for, who it serves, and how we'll know it works.</span></div></li>
-    <li><div>Build on a branch, open a pull request<span>One focused change at a time, described in plain English.</span></div></li>
-    <li><div>CI runs on every pull request<span>Typecheck and lint, unit tests, a production build, then automated accessibility and keyboard checks in a real browser.</span></div></li>
-    <li><div>Check the preview deploy<span>Every pull request gets its own live preview to look at before it merges.</span></div></li>
-    <li><div>Merge, then confirm production<span>The deploy is checked as ready after merge, with Sentry watching for errors.</span></div></li>
-  </ol>
-
   <div class="nums rv" style="--d:.15s">
-    <div><b class="gold">2,027</b><span>reviewed changes merged</span></div>
     <div><b class="gold">459</b><span>database tables</span></div>
     <div><b class="gold">741</b><span>row-level security policies</span></div>
-    <div><b class="gold">39</b><span>scheduled jobs</span></div>
-    <div><b class="gold">7</b><span>CI and guard workflows</span></div>
-    <div><b class="gold">5</b><span>live domains</span></div>
+    <div><b class="gold">39</b><span>scheduled jobs, day and night</span></div>
+    <div><b class="gold">14</b><span>podcast series run through it</span></div>
+    <div><b class="gold">97</b><span>volunteers on record</span></div>
+    <div><b class="gold">2,027</b><span>reviewed changes shipped</span></div>
   </div>
  </div>
 </section>
 
-<!-- 04 AI -->
-<section class="pad" id="ai">
+<!-- 03 CONNECTS -->
+<section class="pad alt" id="connects">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">04 · AI, two ways</span>
-    <h2 class="big" style="margin:16px 0 18px">AI in the product.<br><span class="serif gold">AI in how I build.</span></h2>
+    <span class="eyebrow">03 · How it all connects</span>
+    <h2 class="big" style="margin:16px 0 18px">One story,<br><span class="serif gold">followed all the way through.</span></h2>
+    <p class="lead">This is the path a single hero's story takes. Every step hands the next one what it needs, so nobody re-enters anything.</p>
   </div>
-  <div class="two-cards">
-    <div class="card std rv">
-      <span class="id">Inside the product</span>
-      <h3>Useful, checked and costed</h3>
-      <p>Studio calls the Anthropic API through its SDK for transcripts, drafts, summaries and research. Every call is logged with its model, stage and cost: 14,350 calls so far, about US$168 in total, roughly US$0.36 to $0.55 to produce a full set of assets for one episode.</p>
-      <p>Prompts carry the organisation's voice and its care standard. Every output is then checked automatically against written rules before a person reviews it: 670 checked, 96% passed first time, the rest flagged for a human.</p>
-    </div>
-    <div class="card std rv" style="--d:.1s">
-      <span class="id">How I build</span>
-      <h3>AI-native development, done honestly</h3>
-      <p>I build with Claude Code. I set the direction, write the specs and the rules the code must follow, break the work into small pull requests, review the changes, test them and make the release calls. Claude writes much of the code under that direction.</p>
-      <p>That is how I taught myself: reading every change, debugging in production, designing data models, and learning why something broke before fixing it. I keep closing gaps the same way I started, by building real things people depend on.</p>
-    </div>
-  </div>
+  <ol class="journey rv" style="--d:.1s">
+    <li><span class="dot">1</span><div><h3>The hero signs their Talent Release Form</h3><p>That creates their contact in Salesforce, the organisation's record of truth. Studio pulls the hero and their episode onto the board. Nobody types them in.</p><div class="sys"><span>Salesforce</span><span>Episode board</span></div></div></li>
+    <li><span class="dot">2</span><div><h3>Booked, researched and recorded</h3><p>The host books the conversation, gets a research brief on the hero, and records. Heroes can use a branded, guided recording room tied to their own episode and Drive folder.</p><div class="sys"><span>Bookings</span><span>Research briefs</span><span>Recording Studio</span><span>Google Drive</span></div></div></li>
+    <li><span class="dot">3</span><div><h3>The host files the post-interview form</h3><p>One form inside Studio sets the episode to Recorded in Salesforce, builds the hero's Drive folder, files a PDF of the answers, and moves the hero into production.</p><div class="sys"><span>Post-interview form</span><span>Salesforce</span><span>Drive</span></div></div></li>
+    <li><span class="dot">4</span><div><h3>AI drafts the content pack</h3><p>From the recorded conversation: transcript, show notes, titles, descriptions, chapters, social copy and artwork. Every prompt carries the organisation's voice and its care standard.</p><div class="sys"><span>Anthropic API</span><span>Content Studio</span><span>Artwork</span></div></div></li>
+    <li><span class="dot">5</span><div><h3>Checked by the system, then by a person</h3><p>Every output is checked against written rules for sensitive themes, crisis support, headline safety and how the hero is described. Then a named person reviews and approves it, and owns it.</p><div class="sys"><span>Governance checks</span><span>Human review</span><span>Consent gates</span></div></div></li>
+    <li><span class="dot">6</span><div><h3>Released everywhere, from one place</h3><p>YouTube uploads go up private and scheduled, never live by accident. Captivate sends the episode to Spotify and Apple. Corrected transcripts flow back to every platform. The hero is told their episode is coming.</p><div class="sys"><span>YouTube</span><span>Captivate</span><span>Spotify</span><span>Apple Podcasts</span></div></div></li>
+    <li><span class="dot">7</span><div><h3>Shared and made findable</h3><p>Shorts are cut from moments a person approved. Posts go out to LinkedIn, Facebook, Instagram and TikTok. The story gets its own public page, written so people searching for what that hero lived through can find it.</p><div class="sys"><span>Shorts</span><span>Social</span><span>TikTok</span><span>Stories website</span></div></div></li>
+    <li><span class="dot">8</span><div><h3>The story keeps working</h3><p>It joins the Kintsugi Library: searchable, sorted by theme, its quotes ready to use. Grant writers pull stories by theme, impact reports count them, and Insights shows who listened.</p><div class="sys"><span>Library</span><span>Grants</span><span>Impact reports</span><span>Insights</span></div></div></li>
+    <li><span class="dot">9</span><div><h3>Every night, it reconciles itself</h3><p>Studio checks every episode against Salesforce and settles each difference by evidence-based rules. Salesforce wins on identity and consent, Studio wins on production progress, and nothing becomes a task for a person.</p><div class="sys"><span>Nightly sync</span><span>Salesforce</span></div></div></li>
+  </ol>
+  <p class="loop rv"><b>The loop closes.</b> What one story teaches (themes, quotes, what people search for, what funders want) feeds how the next story is planned, packaged and funded.</p>
  </div>
 </section>
 
-<!-- 05 THE WORK, MAPPED -->
-<section class="pad alt" id="work">
+<!-- 04 INTELLIGENCE -->
+<section class="pad" id="intelligence">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">05 · The work of a junior AI engineer</span>
-    <h2 class="big" style="margin:16px 0 18px">Agents, knowledge,<br><span class="serif gold">integration, measurement.</span></h2>
-    <p class="lead">What an AI engineering team does day to day, and where I've already done it in Studio.</p>
+    <span class="eyebrow">04 · The intelligence</span>
+    <h2 class="big" style="margin:16px 0 18px">The details<br><span class="serif gold">nobody has to remember.</span></h2>
+    <p class="lead">A volunteer team can't hold every rule in their heads. So Studio holds them, and quietly does the right thing.</p>
   </div>
   <div class="formats rv" style="--d:.1s">
-    <div class="card fmt"><span class="rk">Agents and automated processes</span><b>AI that does real work, with a person in the loop</b><p>A Head of Social agent drafts posts as proposals for review, tracks each post's results and runs safety checks. Volunteer onboarding runs chase their own next steps, and 39 scheduled jobs run day and night.</p></div>
-    <div class="card fmt"><span class="rk">Data and documents into knowledge</span><b>Making a library AI and people can use</b><p>3.8 million words of transcript made searchable with Postgres full-text and trigram search, 3,570 tagged quotes, chapters for 388 episodes, 506 past grant answers ready to reuse, and a Help button that answers only from the handbook.</p></div>
-    <div class="card fmt"><span class="rk">Integration</span><b>AI inside the tools teams already use</b><p>Studio reads and writes Salesforce, Google Drive and Docs, YouTube, Captivate, LinkedIn and TikTok, so AI output lands where the work already happens instead of in another tab.</p></div>
-    <div class="card fmt"><span class="rk">Testing and measuring AI output</span><b>Knowing what works, in numbers</b><p>Rule-based checks on every AI output (670 so far, 96% passing first time, the rest flagged with reasons), a pronoun check that holds wrong copy, and every one of 14,350 AI calls logged with its cost, with prompt caching on every call.</p></div>
-    <div class="card fmt"><span class="rk">Working with the people who use it</span><b>Rolling out, refining, improving</b><p>I'm the Production Manager as well as the builder. I onboard team members one by one, ask them for feedback inside the app, and turn what they say into the next change.</p></div>
-    <div class="card fmt"><span class="rk">Cloud and code</span><b>Honest about Azure</b><p>Not Azure yet. I've shipped on Vercel (Sydney region), Supabase Postgres, Cloudflare, a Modal worker for video rendering and GitHub Actions, with Python for the clip tool and render worker. The cloud concepts carry over, and Azure is next on my list.</p></div>
+    <div class="card fmt"><span class="rk">Consent</span><b>Withdrawal stops everything</b><p>Consent sits on the episode record. If a storyteller withdraws, publishing stops everywhere and the trail is kept.</p></div>
+    <div class="card fmt"><span class="rk">Sensitive themes</span><b>Six themes, detected and handled</b><p>Suicide, self-harm, abuse, addiction, violence and grief are detected from the words themselves. Each one adds a content warning, Lifeline 13 11 14 and a mandatory human review.</p></div>
+    <div class="card fmt"><span class="rk">Headline safety</span><b>Hard words kept out of headlines</b><p>The word suicide is kept out of titles, thumbnail words, tags and keywords. Sensitive episodes get extra checks on platform auto-tags and auto-dubbing before release.</p></div>
+    <div class="card fmt"><span class="rk">Dignity</span><b>The hero, described correctly</b><p>One pronoun field is read by every AI writer, and a check holds any copy that gets it wrong. AI is never allowed to invent or alter the hero's story.</p></div>
+    <div class="card fmt"><span class="rk">Agents</span><b>AI that proposes, people who decide</b><p>A Head of Social agent drafts posts as proposals, tracks each post's results and runs safety checks. Nothing it writes goes out without a person.</p></div>
+    <div class="card fmt"><span class="rk">Grounded answers</span><b>Help that only says what's true</b><p>The Help button answers volunteers only from the organisation's handbook, and logs why a question went to a leader instead.</p></div>
+    <div class="card fmt"><span class="rk">Self-healing</span><b>Processes that chase themselves</b><p>Onboarding runs notice a bounced email, resend the welcome, wait on the right leader and flag a run before it stalls.</p></div>
+    <div class="card fmt"><span class="rk">Resilience</span><b>Doesn't break when others do</b><p>Dashboards read saved snapshots, not live calls. If YouTube or a social platform goes down, Studio shows the last good numbers, clearly labelled.</p></div>
+    <div class="card fmt"><span class="rk">Cost</span><b>Every AI dollar on the record</b><p>All 14,350 AI calls are logged with their model and cost, about US$168 in total. A full set of assets for one episode costs about US$0.36 to $0.55.</p></div>
   </div>
  </div>
 </section>
 
-<!-- 05 SAFETY -->
-<section class="pad" id="safety">
+<!-- 05 CARE -->
+<section class="pad alt" id="care">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">06 · Safety by design</span>
-    <h2 class="big" style="margin:16px 0 18px">AI assists.<br><span class="serif gold">Humans decide.</span></h2>
-    <p class="lead">The app handles people's stories of trauma and recovery, so safety isn't a policy someone has to remember. It's enforced in code, governed by two written standards built on recognised frameworks.</p>
+    <span class="eyebrow">05 · Duty of care</span>
+    <h2 class="big" style="margin:16px 0 18px">Governed by standards.<br><span class="serif gold">Enforced by code.</span></h2>
+    <p class="lead">Kintsugi Heroes holds people's stories of trauma, recovery and loss. So before the AI, I wrote the rules it has to follow, built on frameworks used by clinicians, Australian media and government.</p>
   </div>
+  <div class="two-cards">
+    <div class="card std rv"><span class="id">Standard one · KH-TIC-001 · Draft v1.1</span><h3>Trauma-Informed Content and AI Governance Standard</h3><p>How every story is treated: safety, trust, choice, collaboration, empowerment and cultural sensitivity, carried inside every AI prompt the app sends.</p></div>
+    <div class="card std rv" style="--d:.1s"><span class="id">Standard two · KSG-AI-001 · v1.0</span><h3>Kintsugi Studio AI Governance Standard</h3><p>How the AI itself is built and used: every AI feature, every AI-generated output, and all AI-assisted development of the app.</p></div>
+  </div>
+  <div class="nums rv" style="--d:.1s">
+    <div><b class="gold">2</b><span>written standards</span></div>
+    <div><b class="gold">13</b><span>frameworks referenced</span></div>
+    <div><b class="gold">10</b><span>principles</span></div>
+    <div><b class="gold">6</b><span>AI rules enforced</span></div>
+    <div><b class="gold">6</b><span>sensitive themes detected</span></div>
+    <div><b class="gold">65</b><span>consent gates active</span></div>
+  </div>
+  <div class="fw rv" style="--d:.15s">
+    <span>SAMHSA six principles</span><span>Mindframe (Everymind)</span><span>TIP 57 trauma-informed care</span><span>Voice of Witness</span><span>AIATSIS cultural protocols</span><span>Australia's AI Ethics Principles</span><span>Stella Young</span><span>WCAG 2.2</span>
+  </div>
+
+  <h3 class="sub-h rv">The six AI rules, <span class="serif gold">word for word.</span></h3>
   <ol class="rules6 rv" style="--d:.1s">
-    <li><span><b>AI assists, humans decide.</b> Nothing AI-generated about a person publishes without human review.</span></li>
-    <li><span><b>Mandatory review for sensitive themes.</b> Suicide, self-harm, abuse, addiction, violence, grief. Crisis line details travel with the output.</span></li>
-    <li><span><b>AI never invents or alters the person.</b> Their own recorded words are the source of truth.</span></li>
-    <li><span><b>Prompts are part of the standard.</b> A safe output starts with a safe prompt.</span></li>
-    <li><span><b>The reviewer owns the output.</b> As if they wrote it themselves.</span></li>
-    <li><span><b>Transparency by default.</b> AI use is never hidden.</span></li>
+    <li><span><b>AI assists, humans decide.</b> No AI-generated content about a hero's story is published without human review against this standard. A human in the loop is mandatory, not optional.</span></li>
+    <li><span><b>Mandatory review for sensitive themes.</b> Any content touching suicide, self-harm, abuse, addiction, violence, or grief is human-reviewed before it goes anywhere. No exceptions.</span></li>
+    <li><span><b>AI never invents or alters the hero.</b> AI must not embellish, fabricate, or change a hero's words, experience, diagnosis, or framing. The source of truth is always the hero's own recorded words.</span></li>
+    <li><span><b>Prompts are part of the standard.</b> Any prompt or system instruction that generates hero content must instruct safe, trauma-informed framing, and is itself reviewed. A safe output starts with a safe prompt.</span></li>
+    <li><span><b>The reviewer owns the output.</b> Where AI assists, the human who reviews and approves it is accountable for it as if they wrote it themselves.</span></li>
+    <li><span><b>Transparency by default.</b> The team can see where AI is used across the production workflow. AI use is never hidden.</span></li>
   </ol>
-  <div class="fw rv" style="--d:.2s">
-    <span>SAMHSA six principles</span><span>Mindframe (Everymind)</span><span>Voice of Witness</span><span>AIATSIS cultural protocols</span><span>Australia's AI Ethics Principles</span><span>WCAG 2.2</span>
-  </div>
-  <div class="nums rv" style="--d:.25s">
+
+  <h3 class="sub-h rv">Before anything ships, <span class="serif gold">seven questions.</span></h3>
+  <p class="lead rv">From the Kintsugi Pillar. If any answer is no, the work isn't done.</p>
+  <ol class="checkpoint rv" style="--d:.1s">
+    <li>Does it lead with the person, not the label or the trauma?</li>
+    <li>Does it treat the hero's story with the care of a custodian, not the hunger of a publisher?</li>
+    <li>Does it hold the golden joinery and the hero today at the same weight as the fracture?</li>
+    <li>Does it leave the audience with hope and connection?</li>
+    <li>Does it use plain Australian English, with no AI-sounding language?</li>
+    <li>Does it represent the mission accurately: helping people tell the stories they need to share?</li>
+    <li>Is it something the founder, the heroes and the team would be proud to see in the world?</li>
+  </ol>
+
+  <div class="nums rv" style="--d:.1s">
     <div><b class="gold">670</b><span>AI outputs checked</span></div>
     <div><b class="gold">96%</b><span>passed first time</span></div>
     <div><b class="gold">26</b><span>flagged for a person</span></div>
     <div><b class="gold">64</b><span>human reviews recorded</span></div>
-    <div><b class="gold">65</b><span>consent gates active</span></div>
-    <div><b class="gold">6</b><span>AI rules enforced</span></div>
+    <div><b class="gold">1,223</b><span>episode quality checks</span></div>
+    <div><b class="gold">14.3k</b><span>AI calls logged and costed</span></div>
   </div>
-  <p class="nums-note rv">Read 4 December 2026 from Studio's governance tables.</p>
+  <p class="honest rv"><b>Where this stands, plainly:</b> both standards are working drafts adapted from the frameworks above and enforced in code. They have not had independent sign-off yet; a review pack is going to independent psychologists and psychiatrists. None of the organisations named here endorse Studio.</p>
  </div>
 </section>
 
-<!-- 06 TODAY -->
-<section class="pad alt" id="today">
+<!-- 06 KH -->
+<section class="pad" id="tailored">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">07 · Where it stands today</span>
-    <h2 class="big" style="margin:16px 0 18px">199 days in.<br><span class="serif gold">Still shipping every day.</span></h2>
-    <p class="lead">348 changes merged in the fortnight to 4 December. A few of them:</p>
+    <span class="eyebrow">06 · Built around one organisation</span>
+    <h2 class="big" style="margin:16px 0 18px">Tailored to Kintsugi Heroes,<br><span class="serif gold">down to the detail.</span></h2>
+    <p class="lead">Studio isn't generic software with a logo on it. It follows the way this charity actually works, and the people it actually serves.</p>
   </div>
   <div class="formats rv" style="--d:.1s">
-    <div class="card fmt"><b>Post-interview form in the app</b><p>Hosts file the form inside Studio. It updates Salesforce, sets the episode to Recorded, builds the Drive folder and files a PDF.</p></div>
-    <div class="card fmt"><b>Headline safety</b><p>The word suicide is kept out of titles, thumbnail words, tags and keywords, and sensitive episodes get extra checks before release.</p></div>
-    <div class="card fmt"><b>The person, described correctly</b><p>One pronoun field read by every AI writer, with a check that holds any copy that gets it wrong.</p></div>
-    <div class="card fmt"><b>Help grounded in one source</b><p>A Help button that answers volunteers only from the organisation's handbook, and logs why a question went to a leader.</p></div>
+    <div class="card fmt"><b>Its 14 series, its way</b><p>From the flagship Kintsugi Heroes series to disaster recovery, carers, seniors, Pride in Stories and animals, each with its own pipeline view and artwork.</p></div>
+    <div class="card fmt"><b>Its storytellers first</b><p>Heroes are told when their episode is coming, get a guided recording room, and can step away at any time. Their own recorded words are the source of truth.</p></div>
+    <div class="card fmt"><b>Its volunteer workforce</b><p>Guardrails everywhere so nobody feels they could break something, an 11-module onboarding course written from the organisation's own documents, and wellbeing check-ins with support lines one tap away.</p></div>
+    <div class="card fmt"><b>Its record of truth</b><p>Salesforce stays the organisation's record for heroes, consent and episodes. Studio works around it, fills its gaps and never wipes it.</p></div>
+    <div class="card fmt"><b>Its funding</b><p>A grants workspace with 139 opportunities tracked and 506 past answers ready to reuse, plus impact reports drawn from the stories themselves.</p></div>
+    <div class="card fmt"><b>Its voice</b><p>The Kintsugi Pillar, the house voice and plain Australian English are built into every prompt, so AI drafts sound like Kintsugi Heroes, not like AI.</p></div>
   </div>
   <div class="nums rv" style="--d:.15s">
     <div><b class="gold">567</b><span>episode records</span></div>
-    <div><b class="gold">381</b><span>public story pages</span></div>
-    <div><b class="gold">3,570</b><span>library quotes</span></div>
+    <div><b class="gold">189</b><span>hours of conversation in the Library</span></div>
+    <div><b class="gold">3.8m</b><span>words of transcript, searchable</span></div>
+    <div><b class="gold">3,570</b><span>hero quotes, tagged</span></div>
+    <div><b class="gold">381</b><span>public story pages on Google</span></div>
     <div><b class="gold">1,661</b><span>pieces of social artwork</span></div>
-    <div><b class="gold">175</b><span>YouTube uploads, Shorts included</span></div>
-    <div><b class="gold">97</b><span>volunteers on record</span></div>
   </div>
-  <p class="nums-note rv">Read 4 December 2026 from the live database, the code repository and the hosting project. Counts describe use, not outcomes.</p>
  </div>
 </section>
 
-<!-- 07 TRAINING -->
-<section class="pad" id="training">
+<!-- 07 MARKET -->
+<section class="pad alt" id="market">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">08 · How I taught myself</span>
+    <span class="eyebrow">07 · What's out there</span>
+    <h2 class="big" style="margin:16px 0 18px">Nothing on the market<br><span class="serif gold">does this whole job.</span></h2>
+    <p class="lead">I looked. The closest you can get is seven separate tools, each doing one slice, none of them built around care for the storyteller.</p>
+  </div>
+  <div class="tbl-wrap rv" style="--d:.1s">
+    <table class="t">
+      <thead><tr><th>What Studio does</th><th>The usual tool</th><th>Entry price (USD)</th></tr></thead>
+      <tbody>
+        <tr><td>One board for every episode</td><td>Notion</td><td>$10 per member a month</td></tr>
+        <tr><td>Transcripts and editing handoff</td><td>Descript</td><td>$24 per user a month</td></tr>
+        <tr><td>Short clips from full episodes</td><td>Opus Clip</td><td>$19.43 a month (annual)</td></tr>
+        <tr><td>Scheduling social posts with approvals</td><td>Buffer Team</td><td>$10 per channel a month</td></tr>
+        <tr><td>YouTube packaging and search terms</td><td>vidIQ Boost</td><td>about $16.58 a month</td></tr>
+        <tr><td>Finding and tracking grants</td><td>Instrumentl</td><td>from $299 a month</td></tr>
+        <tr><td>Analytics from every platform</td><td>Windsor.ai</td><td>$19 a month</td></tr>
+        <tr class="total"><td colspan="2">Cheapest plan of each, one seat or channel</td><td>about $398 a month</td></tr>
+        <tr class="us"><td colspan="2">Kintsugi Studio, everything above and more</td><td>about A$102 a month to run, plus AI at US$0.36 to $0.55 an episode</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tnote rv">Tool prices researched 31 October 2026 from vendor pages and trackers; vendors change prices often. Studio's running cost is hosting, database and error tracking at list prices. This is avoided spend, not cash saved, and some tools (like Instrumentl's funder database) go deeper in their one area.</p>
+  <div class="ba">
+    <div class="card after rv"><span class="k">What buying can't give you</span>
+      <ul class="ticks">
+        <li>One record that follows a story from first contact to grant report</li>
+        <li>A written care standard checked on every AI word</li>
+        <li>Consent that stops publishing everywhere at once</li>
+        <li>A public stories website built straight from the library</li>
+        <li>One login and one set of access rules, with no per-seat bill that grows with the team</li>
+      </ul>
+    </div>
+    <div class="card rv" style="--d:.1s"><span class="k">Who else could use this</span>
+      <ul class="ticks">
+        <li>Lived-experience and peer-led media</li>
+        <li>Community, disability and human services organisations sharing real stories</li>
+        <li>Oral history, memoir and archive projects</li>
+        <li>Any not-for-profit whose campaigns lean on real people</li>
+        <li>Volunteer-led teams that can't afford to get it wrong</li>
+      </ul>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- 08 ENGINEERING -->
+<section class="pad" id="engineering">
+ <div class="wrap">
+  <div class="rv" style="max-width:860px">
+    <span class="eyebrow">08 · How it's engineered</span>
+    <h2 class="big" style="margin:16px 0 18px">Real software,<br><span class="serif gold">real practice.</span></h2>
+    <p class="lead">A typed, tested, monitored web app with a proper path to production. Every change goes through the same gate.</p>
+  </div>
+  <div class="rv" style="--d:.1s">
+    <span class="stack-label">Front end and app</span>
+    <div class="stack"><span class="chip g">Next.js 16</span><span class="chip g">React 19</span><span class="chip g">TypeScript</span><span class="chip">Tailwind CSS</span><span class="chip">Zod</span><span class="chip">Node 22</span></div>
+    <span class="stack-label">Data and back end</span>
+    <div class="stack"><span class="chip g">Supabase</span><span class="chip g">Postgres</span><span class="chip">Row-level security</span><span class="chip">Full-text and trigram search</span><span class="chip">SQL migrations</span><span class="chip">Scheduled jobs</span></div>
+    <span class="stack-label">AI</span>
+    <div class="stack"><span class="chip g">Anthropic API</span><span class="chip">Claude Code</span><span class="chip">AI agents</span><span class="chip">Prompt design</span><span class="chip">Prompt caching</span><span class="chip">Output checks</span><span class="chip">Cost logging</span></div>
+    <span class="stack-label">Python and workers</span>
+    <div class="stack"><span class="chip g">Python</span><span class="chip">Clip CLI</span><span class="chip">Modal render worker</span></div>
+    <span class="stack-label">Quality and operations</span>
+    <div class="stack"><span class="chip g">GitHub Actions CI</span><span class="chip">Vitest</span><span class="chip">Playwright</span><span class="chip">axe accessibility</span><span class="chip">ESLint</span><span class="chip">Vercel (Sydney)</span><span class="chip">Sentry</span><span class="chip">PostHog</span></div>
+    <span class="stack-label">Integrations</span>
+    <div class="stack"><span class="chip">Salesforce</span><span class="chip">Google Drive and Docs</span><span class="chip">YouTube Data API</span><span class="chip">Captivate API</span><span class="chip">LinkedIn API</span><span class="chip">TikTok API</span><span class="chip">Postiz</span><span class="chip">Resend email</span></div>
+  </div>
+  <h3 class="sub-h rv">2,027 changes, <span class="serif gold">all through the same gate.</span></h3>
+  <ol class="flow rv" style="--d:.1s">
+    <li><div>Write the spec first<span>What the change is for, who it serves, and how we'll know it works.</span></div></li>
+    <li><div>Build on a branch, open a pull request<span>One focused change at a time, described in plain English.</span></div></li>
+    <li><div>CI runs on every pull request<span>Typecheck and lint, unit tests, a production build, then automated accessibility and keyboard checks in a real browser.</span></div></li>
+    <li><div>Check the preview deploy<span>Every pull request gets its own live preview before it merges.</span></div></li>
+    <li><div>Merge, then confirm production<span>The deploy is checked as ready after merge, with Sentry watching for errors.</span></div></li>
+  </ol>
+  <div class="two-cards">
+    <div class="card std rv"><span class="id">AI inside the product</span><h3>Useful, checked and costed</h3><p>Studio calls the Anthropic API for transcripts, drafts, summaries and research. Every call is logged with its model, stage and cost, prompts carry the care standard, and every output is checked before a person sees it.</p></div>
+    <div class="card std rv" style="--d:.1s"><span class="id">AI in how I build</span><h3>AI-native development, done honestly</h3><p>I build with Claude Code. I set the direction, write the specs and the rules the code must follow, break the work into small pull requests, review and test every change, and make the release calls. Claude writes much of the code under that direction, and I'll always say so.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 09 JOURNEY -->
+<section class="pad alt" id="journey">
+ <div class="wrap">
+  <div class="rv" style="max-width:860px">
+    <span class="eyebrow">09 · From nothing</span>
     <h2 class="big" style="margin:16px 0 18px">No computer science degree.<br><span class="serif gold">No bootcamp. Just the work.</span></h2>
-    <p class="lead">Every capability below was learned because the next part of the build needed it.</p>
+    <p class="lead">I taught myself every part of this because the next part of the build needed it.</p>
   </div>
   <ol class="flow rv" style="--d:.1s">
     <li><div>March 2026: the starting point<span>Handed ten Google Docs as a production system, and decided to build something better.</span></div></li>
     <li><div>May: first working app in a day<span>A blank page on 20 May became a working episode tracker by that night.</span></div></li>
     <li><div>June: security and data<span>Real logins, a Postgres data model and row-level security on who can see and change what.</span></div></li>
     <li><div>July: AI features and a rebuild<span>Show notes, artwork, short clips and funding tracking, then a full reorganisation so it was simple to use, not just capable.</span></div></li>
-    <li><div>August to September: going public and integrating<span>A public website, YouTube and podcast publishing wired end to end, and the database moved to Sydney.</span></div></li>
-    <li><div>October: redesign, testing and accessibility<span>A new design system, automated tests and accessibility checks in CI, and an in-app docs library.</span></div></li>
-    <li><div>November to now: team features and sync<span>Volunteer onboarding, a nightly CRM sync and in-app forms, as the team starts using it day to day.</span></div></li>
+    <li><div>August to September: going public and integrating<span>The public stories website, YouTube and podcast publishing wired end to end, and the database moved to Sydney.</span></div></li>
+    <li><div>October: redesign, testing and accessibility<span>A new design system, automated tests and accessibility checks in CI, a rebuilt grants workspace and an in-app docs library.</span></div></li>
+    <li><div>November to now: the whole organisation<span>People and volunteer onboarding, the nightly Salesforce sync, the in-app post-interview form and the Hero Recording Studio, as the team moves in. 348 changes in the fortnight to 4 December alone.</span></div></li>
   </ol>
-  <div class="rv" style="max-width:860px;margin-top:80px">
-    <span class="eyebrow">Eight courses alongside the build</span>
-    <h3 style="font:700 clamp(26px,4vw,40px)/1.08 var(--sans);letter-spacing:-.035em;margin-top:14px">Learned alongside.<br><span class="serif gold">Applied straight away.</span></h3>
-    <p class="lead" style="margin-top:12px">All from Anthropic Academy, the training arm of the company that makes Claude, with university and not-for-profit partners.</p>
-  </div>
+  <h3 class="sub-h rv">Eight courses <span class="serif gold">alongside the build.</span></h3>
+  <p class="lead rv">All from Anthropic Academy, the training arm of the company that makes Claude, with university and not-for-profit partners.</p>
   <div class="courses">
     <div class="card course rv"><span class="rk">With UCC &amp; Ringling</span><b>AI Fluency: Framework &amp; Foundations</b><p>The 4D framework, modes of working with AI, its limits, and prompting technique.</p></div>
     <div class="card course rv" style="--d:.04s"><span class="rk">With CodePath</span><b>AI Fluency for Builders</b><p>Turning a user's voice into AI instructions, and five lenses for judging AI-built products.</p></div>
@@ -460,45 +566,40 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
  </div>
 </section>
 
-<!-- 08 ABOUT ME -->
-<section class="pad alt" id="me">
+<!-- 10 ME -->
+<section class="pad" id="me">
  <div class="wrap">
   <div class="rv" style="max-width:860px">
-    <span class="eyebrow">09 · What I'd bring to a team</span>
+    <span class="eyebrow">10 · What this says about me</span>
     <h2 class="big" style="margin:16px 0 18px">A builder<br><span class="serif gold">who finishes things.</span></h2>
     <p class="lead">Tech was never on my radar. Teaching myself to build Studio changed that, and it's now my main focus.</p>
   </div>
   <div class="ba">
-    <div class="card after rv">
-      <span class="k">What I bring</span>
+    <div class="card after rv"><span class="k">What I bring</span>
       <ul class="ticks">
-        <li>Shipping a real product end to end, from idea to production users</li>
-        <li>Turning messy, human workflows into clear specs and data models</li>
-        <li>Working fluently with AI coding tools, with review and testing built in</li>
+        <li>Shipping a real product end to end, from a blank page to daily users</li>
+        <li>Turning messy, human workflows into clear specs, data models and systems</li>
+        <li>Working fluently with AI, with review, testing and safety built in</li>
         <li>Reading code and judging whether AI output is right</li>
-        <li>Debugging live systems and integrations calmly</li>
-        <li>Safety, privacy and accessibility thinking from day one</li>
-        <li>Strong communication: years of asking the right questions and explaining things plainly to people under pressure</li>
+        <li>Integrating the tools an organisation already relies on</li>
+        <li>Strong communication: asking the right questions and explaining things plainly</li>
       </ul>
     </div>
-    <div class="card rv" style="--d:.1s">
-      <span class="k">What I want to grow</span>
+    <div class="card rv" style="--d:.1s"><span class="k">What I'm growing next</span>
       <ul class="ticks">
-        <li>Computer science fundamentals and writing more Python by hand</li>
-        <li>System design for larger scale and larger teams</li>
-        <li>Code review as part of an engineering team, not only with AI</li>
-        <li>Formal evals, retrieval with embeddings, and agent patterns at scale</li>
-        <li>Azure and its AI services</li>
+        <li>Computer science fundamentals and writing more code by hand</li>
+        <li>Formal evals, retrieval with embeddings and agent patterns at scale</li>
+        <li>Major cloud platforms beyond the ones I've shipped on</li>
+        <li>Code review as part of an engineering team</li>
         <li>Learning from senior engineers on a real team</li>
       </ul>
     </div>
   </div>
-  <p class="honest rv"><b>Plainly:</b> I'm self-taught and early in my engineering career. Studio was designed and directed by me and engineered with Claude Code, and I'll always say so. What it proves is that I can teach myself fast, stick at something hard, and ship work people rely on every day.</p>
  </div>
 </section>
 
 <!-- QUOTE -->
-<section class="pad pull" id="quote">
+<section class="pad pull alt" id="quote">
  <div class="wrap">
   <div class="rv">
     <q>I've spent years on the receiving end of systems that weren't built for the people using them. <em>Kintsugi Studio is what happens when the person who builds the thing has done the work the thing is for.</em></q>
@@ -507,15 +608,15 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
  </div>
 </section>
 
-<!-- FINALE -->
+<!-- CONTACT -->
 <section class="pad" id="contact">
  <div class="wrap">
   <div class="finale rv">
-    <span class="eyebrow">Let's talk</span>
+    <span class="eyebrow">See it for yourself</span>
     <h2>Happy to walk you through it live.</h2>
-    <p class="lead">A screen-share tour of the working app, the codebase and the way I build. No participant data shown.</p>
+    <p class="lead">A screen-share tour of the working system, the codebase and the way I build. No storyteller data shown.</p>
     <div class="ctab">
-      <a class="btn g" href="mailto:hello@baileycode.com?subject=Kintsugi%20Studio%20portfolio">hello@baileycode.com</a>
+      <a class="btn g" href="mailto:hello@baileycode.com?subject=Kintsugi%20Studio">hello@baileycode.com</a>
       <a class="btn" href="https://kintsugistudio.app/standards" target="_blank" rel="noopener">The written standards ↗</a>
       <a class="btn" href="https://kintsugiheroesstories.com" target="_blank" rel="noopener">The public stories site ↗</a>
     </div>
@@ -526,7 +627,7 @@ footer .fine{text-transform:none;letter-spacing:.02em;max-width:720px;margin-inl
 <footer>
   <p><a href="/">Bailey Code</a> · Tony Bailey · Melbourne, Australia</p>
   <p>hello@baileycode.com</p>
-  <p class="fine">Kintsugi Studio is designed, built and owned by Tony Bailey. Kintsugi Heroes uses it as its production platform. Figures read 4 December 2026 from the live database, the code repository and the hosting project.</p>
+  <p class="fine">Kintsugi Studio is designed, built and owned by Tony Bailey. Kintsugi Heroes uses it as its operating platform. Figures read 4 December 2026 from the live database, the code repository and the hosting project; counts describe use, not outcomes. Market prices researched 31 October 2026.</p>
 </footer>
 
 <script>

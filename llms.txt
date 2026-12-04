@@ -14,7 +14,7 @@
 - [Melbourne summer outings guide](https://baileycode.com/summer-outings-guide): free and paid summer outings in Melbourne and Geelong for people with disability, with concession prices, Companion Card, sensory-friendly sessions and wheelchair access.
 
 ## Portfolio
-- [Kintsugi Studio case study](https://baileycode.com/kintsugi-studio): a full-stack, AI-native production platform Tony, a self-taught developer, designed and built from nothing for a not-for-profit podcast network (Next.js, TypeScript, Supabase, Anthropic API), running in production.
+- [Kintsugi Studio case study](https://baileycode.com/kintsugi-studio): the full AI-native operating system Tony, a self-taught developer, designed and built from nothing for a not-for-profit storytelling charity, with trauma-informed AI governance enforced in code (Next.js, TypeScript, Supabase, Anthropic API).
 
 ## About
 - Founder: Tony Bailey, Melbourne. Graduate Certificate of Counselling (Torrens University Australia), Masters of Counselling in progress.
