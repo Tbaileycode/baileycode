@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en-AU">
+<script>document.documentElement.className+=" js"</script>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -189,10 +190,47 @@ footer.bc p{max-width:70ch;margin:0 0 8px}
 footer.bc .fm{margin-top:24px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 footer.bc .fm a{text-decoration:underline;text-underline-offset:3px}
 @media print{body{background:#fff}.sub,.brand b{color:#000}}
+
+/* ---------- navigation: quick finder, collapsible sections, back to top ---------- */
+.skip{position:absolute;left:8px;top:-60px;z-index:50;background:var(--sea);color:#0a0907;padding:10px 14px;font-weight:700}
+.skip:focus{top:8px}
+.finder{margin:0 0 22px}
+.finder h2{font-size:clamp(24px,3vw,32px);margin:0 0 6px}
+.finder>p{color:var(--muted);margin:0 0 14px;max-width:62ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.tiles a{display:block;height:100%;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--sea);border-radius:2px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.tiles a:hover,.tiles a:focus-visible{border-color:var(--sea);background:var(--sun-soft)}
+.tiles b{display:block;font:500 18px/1.2 var(--display);color:var(--sun);margin-bottom:4px}
+.tiles span{display:block;font-size:14.5px;color:var(--muted);line-height:1.4}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
+.toolbar .chip{font-size:12px}
+.js section.sec{padding:0;margin:0;border-top:1px solid var(--line)}
+.js section.sec:first-of-type{border-top:1px solid var(--line)}
+.js section.sec>.eyebrow{display:none}
+.js .sec>h2{margin:0;font-size:inherit;letter-spacing:0}
+.sec-toggle{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;width:100%;padding:18px 4px;cursor:pointer}
+.sec-toggle:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.sec-toggle .grp{grid-column:1;font:500 11px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--sea)}
+.sec-toggle .ttl{grid-column:1;font:400 clamp(22px,3vw,30px)/1.1 var(--display);letter-spacing:-.02em;color:var(--ink);font-variation-settings:"opsz" 120,"SOFT" 30}
+.sec-toggle .sum{grid-column:1;font:400 15px/1.4 var(--body);color:var(--muted)}
+.sec-toggle .chev{grid-column:2;grid-row:1/4;display:flex;align-items:center;gap:8px;font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sun);white-space:nowrap}
+.sec-toggle .chev::after{content:"";width:10px;height:10px;border-right:2px solid var(--sun);border-bottom:2px solid var(--sun);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+.sec-toggle[aria-expanded="true"] .chev::after{transform:rotate(-135deg) translateY(-2px)}
+.sec-toggle:hover .ttl{color:var(--sun)}
+.sec-body{padding:6px 0 26px}
+.sec-body[hidden]{display:none}
+.sec-end{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0 0;font-size:15px}
+.totop{position:fixed;right:18px;bottom:18px;z-index:30;font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--sea);color:#0a0907;border:0;border-radius:2px;padding:12px 14px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+@media (max-width:720px){.sec-toggle .chev span{display:none}.sec-toggle{padding:16px 2px}.tiles{grid-template-columns:1fr 1fr}.tiles b{font-size:16px}.tiles span{font-size:13.5px}}
+@media (max-width:340px){.tiles{grid-template-columns:1fr}}
+@media print{.finder,.toolbar,.totop,.sec-end,.sec-toggle .chev,.sec-toggle .sum{display:none!important}.sec-body[hidden]{display:block!important}}
+@media (prefers-reduced-motion:reduce){.sec-toggle .chev::after,.totop{transition:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://baileycode.com/#org", "name": "Bailey Code", "url": "https://baileycode.com/", "logo": "https://baileycode.com/favicon.svg", "founder": {"@id": "https://baileycode.com/#tony"}}, {"@type": "Person", "@id": "https://baileycode.com/#tony", "name": "Tony Bailey", "url": "https://baileycode.com/", "image": "https://baileycode.com/tony.jpg", "jobTitle": "Founder, Bailey Code", "worksFor": {"@id": "https://baileycode.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bailey Code", "item": "https://baileycode.com/"}, {"@type": "ListItem", "position": 2, "name": "Summer outings guide", "item": "https://baileycode.com/summer-outings-guide"}]}, {"@type": "Article", "@id": "https://baileycode.com/summer-outings-guide#article", "headline": "Melbourne Summer Outings Guide 2026-27", "description": "Free and paid summer outings across Melbourne and Geelong for people with disability, families and support workers. Concession prices, Companion Card, sensory-friendly sessions and wheelchair access.", "author": {"@id": "https://baileycode.com/#tony"}, "publisher": {"@id": "https://baileycode.com/#org"}, "datePublished": "2026-11-18", "dateModified": "2026-12-05", "mainEntityOfPage": "https://baileycode.com/summer-outings-guide", "image": "https://baileycode.com/og.jpg", "inLanguage": "en-AU", "audience": {"@type": "Audience", "audienceType": "People with disability, families, carers and support workers"}, "spatialCoverage": {"@type": "Place", "name": "Melbourne and Geelong, Victoria, Australia"}}]}</script>
 </head>
 <body class="guide">
+<a class="skip" href="#finder-h">Skip to the guide</a>
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="/">Bailey<b>Code</b></a><span class="sub">Summer Outings Guide</span>
@@ -225,6 +263,21 @@ footer.bc .fm a{text-decoration:underline;text-underline-offset:3px}
 <div class="wrap">
   <nav class="rail" aria-label="Sections"><div class="navgroup"><p>Start here</p><a href="#top-picks">Top picks</a><a href="#calendar">Calendar</a></div><div class="navgroup"><p>Costs</p><a href="#prices">Prices and Companion Card</a><a href="#deals">Offers and deals</a><a href="#free">Free all summer</a></div><div class="navgroup"><p>Access</p><a href="#sensory">Sensory-friendly</a><a href="#autism-adhd">Autism and ADHD</a><a href="#wheelchair">Wheelchair access</a><a href="#pools">Accessible pools</a></div><div class="navgroup"><p>What&#x27;s on</p><a href="#festivals">Festivals</a><a href="#expos">Expos and fan events</a><a href="#sport">Sport</a><a href="#film">Film and IMAX</a><a href="#museums">Museums and galleries</a><a href="#interests">By interest</a><a href="#regulars">Low-cost and adults</a><a href="#nye-cinemas">NYE and outdoor cinemas</a></div><div class="navgroup"><p>By area</p><a href="#east">Eastern suburbs</a><a href="#geelong">Geelong and coast</a><a href="#more-melbourne">More across Melbourne</a><a href="#more-areas">North, west, south-east</a><a href="#yarra-dandenongs">Yarra Valley, Dandenongs</a></div><div class="navgroup"><p>Planning</p><a href="#hot-days">Hot days</a><a href="#transport">Transport</a></div><div class="navgroup"><p>Support</p><a href="#food-relief">Christmas food relief</a><a href="#workers">For support workers</a><a href="#families">For participants and families</a><a href="#sources">Sources and gaps</a></div></nav>
   <main>
+    <div class="finder" aria-labelledby="finder-h">
+      <h2 id="finder-h" tabindex="-1">What are you looking for?</h2>
+      <p>Pick one to jump straight there, or open any section below.</p>
+      <ul class="tiles">
+        <li><a href="#free" data-open="free,top-picks"><b>Free things to do</b><span>Galleries, beaches, museums with a concession card</span></a></li>
+        <li><a href="#calendar"><b>What&#x27;s on soon</b><span>Dated events, filter by month or free only</span></a></li>
+        <li><a href="#sensory" data-open="sensory,autism-adhd"><b>Quiet and sensory-friendly</b><span>Low sensory sessions, autism and ADHD groups</span></a></li>
+        <li><a href="#wheelchair" data-open="wheelchair,pools"><b>Wheelchair access</b><span>Changing Places, beach wheelchairs, pools</span></a></li>
+        <li><a href="#prices" data-open="prices,deals"><b>Prices and Companion Card</b><span>Who gets in free, concession prices, deals</span></a></li>
+        <li><a href="#east"><b>Near me</b><span>East, north, west, south-east, Geelong and more</span></a></li>
+        <li><a href="#food-relief"><b>Christmas food and meals</b><span>Free meals and food relief by area</span></a></li>
+        <li><a href="#workers" data-open="workers,families"><b>Tips for the day</b><span>For support workers, participants and families</span></a></li>
+      </ul>
+    </div>
+    <div class="toolbar" role="group" aria-label="Sections"><button type="button" class="chip" id="openAll">Open all sections</button><button type="button" class="chip" id="closeAll">Close all sections</button></div>
     <nav class="areas" aria-label="Browse by area"><span>Browse by area</span>
 <a href="#top-picks">City</a><a href="#east">East</a><a href="#more-areas-northern-suburbs">North</a><a href="#more-areas-western-suburbs">West</a><a href="#more-areas-south-east-and-bayside">South-east</a><a href="#yarra-dandenongs">Yarra Valley and Dandenongs</a><a href="#more-areas-mornington-peninsula-and-phillip-island">Peninsula</a><a href="#geelong">Geelong</a></nav>
     <p class="note"><strong>Before you book:</strong> prices, dates and access details can change. Confirm on the linked site or phone the venue first.</p>
@@ -2057,5 +2110,108 @@ footer.bc .fm a{text-decoration:underline;text-underline-offset:3px}
   }
 })();
 </script>
+<script>
+(function(){
+  var SUM={
+    'top-picks':'The best free and best value outings this summer',
+    'calendar':'Every dated event in date order, with month and free filters',
+    'prices':'Adult, concession and Companion Card prices at the main venues',
+    'deals':'Discounts, cheap days and cards that save money',
+    'free':'Free indoor spots, accessible beaches and outdoor walks',
+    'sensory':'Low sensory sessions, relaxed performances and inclusive sport',
+    'autism-adhd':'Low sensory sessions, movement ideas and social groups',
+    'wheelchair':'Changing Places, free wheelchair loans, sport seating and taxis',
+    'pools':'Ramps, hoists, aquatic wheelchairs and free carer entry',
+    'festivals':'Midsumma, Lunar New Year, St Kilda, Pako Festa and more, mostly free',
+    'expos':'Brickvention and the Source Kids Disability Expo',
+    'sport':'Cricket, tennis, basketball, football and athletics',
+    'film':'Release dates, Dune on IMAX 70mm, Moonlight and rooftop cinemas',
+    'museums':'Barbie, Lifelike puppets, Scienceworks shows and the NGV Triennial',
+    'interests':'Ideas matched to what the person already loves',
+    'regulars':'Libraries, neighbourhood houses, men\'s sheds, bowls and discos',
+    'nye-cinemas':'Free alcohol-free NYE zones, Share the Spirit and drive-in movies',
+    'east':'Carols, Box Hill Chinese New Year and the Summer Salon, all free',
+    'geelong':'Events, beaches and food relief in Geelong and the coast',
+    'more-melbourne':'Carols in Hume, Knox, Wyndham and Stonnington, and Fed Square',
+    'more-areas':'Splash parks, play spaces, carols, Penguin Parade and city venues',
+    'yarra-dandenongs':'Trails, water play and day trips in the hills',
+    'hot-days':'Fire bans, what closes, and cool places to go instead',
+    'transport':'Free travel for companions, half-price taxis and step-free trams',
+    'food-relief':'Christmas Day lunches and free meals across Melbourne',
+    'workers':'Cards to bring, who pays and how to plan a smooth day',
+    'families':'Cards worth having and what to tell your support worker',
+    'sources':'What is confirmed, what is still unknown, and the pages used'
+  };
+  var secs=[].slice.call(document.querySelectorAll('main section'));
+  var byId={};
+  secs.forEach(function(s,i){
+    var h=s.querySelector('h2'), eb=s.querySelector('.eyebrow');
+    if(!h)return;
+    var body=document.createElement('div'); body.className='sec-body'; body.id=s.id+'-body';
+    var n=h.nextSibling; while(n){var nx=n.nextSibling; body.appendChild(n); n=nx;}
+    var count=body.querySelectorAll('li, tbody tr').length;
+    var next=secs[i+1], nh=next&&next.querySelector('h2');
+    var end=document.createElement('p'); end.className='sec-end';
+    end.innerHTML=(nh?'<a href="#'+next.id+'" data-next>Next: '+nh.textContent+'</a>':'')+'<a href="#top">Back to the top</a>';
+    body.appendChild(end);
+    s.appendChild(body);
+    var title=h.textContent;
+    var b=document.createElement('button'); b.type='button'; b.className='sec-toggle';
+    b.setAttribute('aria-expanded','false'); b.setAttribute('aria-controls',body.id);
+    b.innerHTML='<span class="grp">'+(eb?eb.textContent:'')+'</span><span class="ttl">'+title+'</span><span class="sum">'+(SUM[s.id]||'')+(count?' · '+count+' entries':'')+'</span><span class="chev" aria-hidden="true"><span>Open</span></span>';
+    h.textContent=''; h.appendChild(b);
+    s.classList.add('sec'); body.hidden=true;
+    b.addEventListener('click',function(){set(s,body.hidden)});
+    byId[s.id]=s;
+  });
+  function set(s,open){
+    var b=s.querySelector('.sec-toggle'), body=s.querySelector('.sec-body');
+    if(!b)return; body.hidden=!open; b.setAttribute('aria-expanded',open?'true':'false');
+    var l=b.querySelector('.chev span'); if(l)l.textContent=open?'Close':'Open';
+  }
+  function owner(id){ if(byId[id])return byId[id]; var el=document.getElementById(id); return el&&el.closest?el.closest('main section'):null; }
+  function go(id,extra){
+    var s=owner(id); if(!s)return false;
+    set(s,true); (extra||[]).forEach(function(x){if(byId[x])set(byId[x],true)});
+    var t=document.getElementById(id)||s;
+    t.scrollIntoView({block:'start'});
+    var btn=s.querySelector('.sec-toggle'); if(btn&&t===s)btn.focus({preventScroll:true});
+    return true;
+  }
+  // open the first section by default
+  if(byId['top-picks']&&window.matchMedia('(min-width:981px)').matches)set(byId['top-picks'],true);
+  // in-page links open their section
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a)return;
+    var id=a.getAttribute('href').slice(1);
+    if(id==='top'){e.preventDefault();window.scrollTo(0,0);history.replaceState(null,'','#top');return;}
+    var extra=(a.getAttribute('data-open')||'').split(',').filter(Boolean);
+    if(owner(id)){e.preventDefault(); go(id,extra); history.replaceState(null,'','#'+id);}
+  });
+  if(location.hash.length>1){var h0=decodeURIComponent(location.hash.slice(1));go(h0);window.addEventListener('load',function(){setTimeout(function(){go(h0)},50)});}
+  window.addEventListener('hashchange',function(){go(decodeURIComponent(location.hash.slice(1)))});
+  document.getElementById('openAll').addEventListener('click',function(){secs.forEach(function(s){set(s,true)})});
+  document.getElementById('closeAll').addEventListener('click',function(){secs.forEach(function(s){set(s,false)})});
+  // search: open sections with matches, restore afterwards
+  var q=document.getElementById('q'), saved=null;
+  q.addEventListener('input',function(){
+    var v=q.value.trim();
+    if(v){
+      if(!saved)saved=secs.map(function(s){var b=s.querySelector('.sec-body');return b&&!b.hidden});
+      secs.forEach(function(s){set(s,!s.classList.contains('hq'))});
+    }else if(saved){
+      secs.forEach(function(s,i){set(s,saved[i])}); saved=null;
+    }
+  });
+  // back to top button
+  var tt=document.createElement('button'); tt.type='button'; tt.className='totop'; tt.textContent='Back to top';
+  tt.addEventListener('click',function(){window.scrollTo(0,0); var f=document.getElementById('finder-h'); if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true});}});
+  document.body.appendChild(tt);
+  var onScroll=function(){tt.classList.toggle('show',window.scrollY>900)};
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  window.addEventListener('beforeprint',function(){secs.forEach(function(s){set(s,true)})});
+})();
+</script>
+
 </body>
 </html>
