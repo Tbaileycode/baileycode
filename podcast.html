@@ -3,26 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Podcast Episodes | Bailey Code</title>
-<meta name="description" content="Listen to episodes of the podcast from Tony Bailey, starting with Episode 01, Clarity Not A Cure.">
+<title>Fall From Grace Podcast with Tony Bailey | Episodes, Notes and Transcripts</title>
+<meta name="description" content="Fall From Grace, the podcast from Tony Bailey: losing a business, addiction and recovery, and a late ADHD diagnosis. Every episode with show notes, chapters and full transcript.">
 <link rel="canonical" href="https://baileycode.com/podcast">
-<meta property="og:title" content="Podcast Episodes | Bailey Code">
-<meta property="og:description" content="Listen to episodes from Tony Bailey, starting with Episode 01, Clarity Not A Cure.">
-<meta property="og:type" content="article">
+<meta property="og:title" content="Fall From Grace Podcast with Tony Bailey | Episodes, Notes and Transcripts">
+<meta property="og:description" content="Fall From Grace, the podcast from Tony Bailey: losing a business, addiction and recovery, and a late ADHD diagnosis. Every episode with show notes, chapters and full transcript.">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://baileycode.com/podcast">
 <meta property="og:site_name" content="Bailey Code">
 <meta property="og:locale" content="en_AU">
 <meta name="theme-color" content="#0d0b08">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:image" content="https://baileycode.com/og.jpg">
+<link rel="alternate" type="application/rss+xml" title="Fall From Grace" href="https://api.riverside.com/hosting/k5xF5oeL.rss">
+<meta property="og:image" content="https://baileycode.com/podcast/img/show.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://baileycode.com/og.jpg">
+<meta name="twitter:image" content="https://baileycode.com/podcast/img/show.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="/styles.css">
-<style>.ep{margin:2rem 0 3rem}.ep h2{margin:0 0 .25rem}.ep-meta{font-family:"JetBrains Mono",monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#d4a84a;margin:0 0 1rem}.ep-frame{position:relative;width:100%;aspect-ratio:16/9;border:1px solid rgba(212,168,74,.3);border-radius:6px;overflow:hidden;background:#000}.ep-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+<style>
+.pod-head{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+@media(min-width:760px){.pod-head{grid-template-columns:220px minmax(0,1fr)}}
+.pod-head img{width:100%;max-width:260px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:6px;border:1px solid var(--rule-strong);display:block}
+/*old*/.listen{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.listen a{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(212,168,74,.45);color:var(--gold-soft);padding:10px 14px;border-radius:3px}
+.listen a:hover{background:rgba(212,168,74,.12)}
+.ep-list{display:grid;gap:22px;margin:0;padding:0;list-style:none}
+.ep-card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start;padding:18px;border:1px solid var(--rule);border-radius:6px;background:var(--bg-card);transition:border-color .2s}
+.ep-card:hover{border-color:rgba(212,168,74,.5)}
+.ep-card img{width:96px;height:96px;object-fit:cover;border-radius:4px}
+.ep-card h2{font-size:1.2rem;line-height:1.3;margin:.1rem 0 .4rem;font-weight:500}
+.ep-card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.ep-meta{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#d4a84a;margin:0}
+.ep-frame{position:relative;width:100%;aspect-ratio:16/9;border:1px solid rgba(212,168,74,.3);border-radius:6px;overflow:hidden;background:#000;margin:0 0 1.5rem}
+.ep-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player{margin:0 0 1.5rem;padding:16px;border:1px solid rgba(212,168,74,.3);border-radius:6px;background:var(--bg-card)}
+.player audio{width:100%}
+.player p{margin:.5rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+.ep-card img,.ep-art{height:auto}.ep-art{width:100%;max-width:340px;border-radius:6px;border:1px solid var(--rule-strong);display:block;margin:0 0 1.5rem}
+.prose h3{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:2.2rem 0 .6rem;font-weight:500}
+.prose a{color:var(--gold-soft);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.chapters{list-style:none;padding:0}
+.chapters li{display:flex;gap:14px;padding:.25rem 0;border-bottom:1px solid var(--rule)}
+.chapters li span{font-family:var(--mono);font-size:.85rem;color:var(--gold);min-width:3.4em}
+.support{border:1px solid rgba(212,168,74,.35);border-radius:6px;padding:18px 20px;margin:2rem 0;background:rgba(212,168,74,.05)}
+.support p{margin:.2rem 0}.support a{color:var(--gold-soft);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;word-break:break-all}
+details.transcript{margin:2rem 0;border-top:1px solid var(--rule);padding-top:1rem}
+details.transcript summary{cursor:pointer;font-family:var(--mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft)}
+.faq dt{font-weight:600;margin-top:1rem}
+.faq dd{margin:.2rem 0 0}
+.listen-links{list-style:none;padding:0;margin:18px 0 0;font-size:.95rem}.listen-links li{margin:.25rem 0;color:var(--ink-soft)}.listen-links a{color:var(--gold-soft);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;word-break:break-all}
+.prose a{word-break:break-word}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "PodcastSeries", "@id": "https://baileycode.com/podcast#series", "name": "Fall From Grace", "url": "https://baileycode.com/podcast", "webFeed": "https://api.riverside.com/hosting/k5xF5oeL.rss", "image": "https://baileycode.com/podcast/img/show.jpg", "author": {"@type": "Person", "@id": "https://baileycode.com/#tony", "name": "Tony Bailey", "url": "https://baileycode.com/"}, "inLanguage": "en-AU", "description": "Fall From Grace is Tony Bailey telling it how it actually went: the life before, the fall, the truth he had to face, and the rebuild he is still in. Lived experience of losing a business, addiction and recovery, and a late ADHD diagnosis.", "sameAs": ["https://podcasts.apple.com/au/podcast/fall-from-grace/id6832000792", "https://open.spotify.com/show/5Iu2I6HhGxleyD1yDbtA5p", "https://www.youtube.com/@FallFromGracePodcast", "https://www.instagram.com/fallfromgracewithtony"]}, {"@type": "PodcastEpisode", "url": "https://baileycode.com/podcast/episode-2-the-day-i-lost-my-business", "name": "The Day I Lost My Business: Owning Your Part Without the Shame", "datePublished": "2026-12-09", "partOfSeries": {"@id": "https://baileycode.com/podcast#series"}}, {"@type": "PodcastEpisode", "url": "https://baileycode.com/podcast/episode-1-clarity-not-a-cure", "name": "Clarity, Not a Cure: The Late ADHD Diagnosis That Explained Years of Relapse", "datePublished": "2026-11-27", "partOfSeries": {"@id": "https://baileycode.com/podcast#series"}}, {"@type": "PodcastEpisode", "url": "https://baileycode.com/podcast/trailer-im-not-walking-away-again", "name": "I'm Not Walking Away Again: Starting Over After Losing Everything", "datePublished": "2026-11-07", "partOfSeries": {"@id": "https://baileycode.com/podcast#series"}}]}</script>
 </head>
 <body class="page">
 <nav class="navbar scrolled">
@@ -42,19 +77,39 @@
 <section class="page-hero">
   <div class="col">
     <p class="crumbs"><a href="/">Bailey Code</a> / Podcast</p>
-    <p class="sec-eyebrow">The podcast</p>
-    <h1 class="sec-head">Podcast <em>episodes.</em></h1>
-    <p class="sec-intro lead">Conversations on clarity, recovery and figuring out the code to finding you. New episodes are added here as they go live.</p>
+    <div class="pod-head">
+      <img src="/podcast/img/show.jpg" width="600" height="600" alt="Fall From Grace podcast cover art">
+      <div>
+        <p class="sec-eyebrow">The podcast</p>
+        <h1 class="sec-head">Fall From <em>Grace.</em></h1>
+        <p class="sec-intro lead">Me telling it how it actually went: the life before, the fall, the truth I had to face, and the rebuild I'm still in. Losing a business, addiction and recovery, and a late ADHD diagnosis, told from lived experience.</p>
+        <ul class="listen-links"><li>Apple Podcasts: <a href="https://podcasts.apple.com/au/podcast/fall-from-grace/id6832000792" target="_blank" rel="noopener">https://podcasts.apple.com/au/podcast/fall-from-grace/id6832000792</a></li><li>Spotify: <a href="https://open.spotify.com/show/5Iu2I6HhGxleyD1yDbtA5p" target="_blank" rel="noopener">https://open.spotify.com/show/5Iu2I6HhGxleyD1yDbtA5p</a></li><li>YouTube: <a href="https://www.youtube.com/@FallFromGracePodcast" target="_blank" rel="noopener">https://www.youtube.com/@FallFromGracePodcast</a></li><li>Instagram: <a href="https://www.instagram.com/fallfromgracewithtony" target="_blank" rel="noopener">https://www.instagram.com/fallfromgracewithtony</a></li></ul>
+      </div>
+    </div>
   </div>
 </section>
 <section class="prose-sec">
-  <div class="col prose">
-    <article class="ep">
-      <p class="ep-meta">Episode 01</p>
-      <h2>Clarity Not A Cure</h2>
-      <div class="ep-frame"><iframe src="https://api.riverside.fm/embeddable-components/embedded-assets/public/7W9WjYeJg7Ex" title="Episode 01 Clarity Not A Cure" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-    </article>
-    <p>Prefer your podcast app? Find Fall From Grace on <a href="https://podcasts.apple.com/au/podcast/fall-from-grace/id6832000792" target="_blank" rel="noopener">Apple Podcasts</a>, <a href="https://open.spotify.com/show/5Iu2I6HhGxleyD1yDbtA5p" target="_blank" rel="noopener">Spotify</a> or <a href="https://www.youtube.com/@fallfromgracepodcast" target="_blank" rel="noopener">YouTube</a>.</p>
+  <div class="col">
+    <p class="sec-eyebrow">Episodes</p>
+    <ul class="ep-list">
+<li><a class="ep-card" href="/podcast/episode-2-the-day-i-lost-my-business"><img src="/podcast/img/episode-2.jpg" width="96" height="96" loading="lazy" alt=""><div><p class="ep-meta">Episode 02 &middot; 18:27</p><h2>The Day I Lost My Business: Owning Your Part Without the Shame</h2><p>The morning the administrators came in, and what I&#x27;ve learned since about guilt, shame and owning your part.</p></div></a></li>
+<li><a class="ep-card" href="/podcast/episode-1-clarity-not-a-cure"><img src="/podcast/img/episode-1.jpg" width="96" height="96" loading="lazy" alt=""><div><p class="ep-meta">Episode 01 &middot; 22:42</p><h2>Clarity, Not a Cure: The Late ADHD Diagnosis That Explained Years of Relapse</h2><p>A doctor&#x27;s question at a rehab intake, seven years of knocking on doors, and the five minutes that made it make sense.</p></div></a></li>
+<li><a class="ep-card" href="/podcast/trailer-im-not-walking-away-again"><img src="/podcast/img/show.jpg" width="96" height="96" loading="lazy" alt=""><div><p class="ep-meta">Trailer &middot; 3:05</p><h2>I&#x27;m Not Walking Away Again: Starting Over After Losing Everything</h2><p>Losing the business and the house, ten years of trying, and why I&#x27;m not walking away again.</p></div></a></li>
+    </ul>
+    <aside class="support" aria-label="Support services">
+<p><strong>If this brought anything up for you, you don't have to sit with it alone.</strong></p>
+<p>Emergency: 000</p>
+<p>Lifeline (24/7): 13 11 14, text 0477 13 11 14, <a href="https://www.lifeline.org.au" target="_blank" rel="noopener">https://www.lifeline.org.au</a></p>
+<p>Beyond Blue (24/7): 1300 22 4636, <a href="https://www.beyondblue.org.au" target="_blank" rel="noopener">https://www.beyondblue.org.au</a></p>
+<p>Suicide Call Back Service (24/7): 1300 659 467, <a href="https://www.suicidecallbackservice.org.au" target="_blank" rel="noopener">https://www.suicidecallbackservice.org.au</a></p>
+<p>MensLine Australia (24/7): 1300 78 99 78, <a href="https://mensline.org.au" target="_blank" rel="noopener">https://mensline.org.au</a></p>
+<p>National Alcohol and Other Drug Hotline (24/7): 1800 250 015, <a href="https://www.health.gov.au/contacts/national-alcohol-and-other-drug-hotline" target="_blank" rel="noopener">https://www.health.gov.au/contacts/national-alcohol-and-other-drug-hotline</a></p>
+<p>DirectLine, Victoria (24/7): 1800 888 236, <a href="https://www.directline.org.au" target="_blank" rel="noopener">https://www.directline.org.au</a></p>
+<p>Narcotics Anonymous Australia: 1300 652 820, <a href="https://www.na.org.au" target="_blank" rel="noopener">https://www.na.org.au</a></p>
+<p>Small Business Debt Helpline (weekdays): 1800 413 828, <a href="https://sbdh.org.au" target="_blank" rel="noopener">https://sbdh.org.au</a></p>
+<p>National Debt Helpline (weekdays): 1800 007 007, <a href="https://ndh.org.au" target="_blank" rel="noopener">https://ndh.org.au</a></p>
+<p>Family Drug Support (24/7): 1300 368 186, <a href="https://fds.org.au" target="_blank" rel="noopener">https://fds.org.au</a></p>
+</aside>
   </div>
 </section>
 </main>
