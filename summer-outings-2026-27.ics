@@ -23,7 +23,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:myer-christmas-windows@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270106
 SUMMARY:Myer Christmas Windows
@@ -34,7 +34,7 @@ URL:https://www.myer.com.au/mychristmas/christmas-windows
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-s-christmas-festival-and-chris@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261226
 SUMMARY:Melbourne's Christmas Festival and Christmas Square
@@ -46,7 +46,7 @@ URL:https://www.melbourne.vic.gov.au/christmas-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:moonlight-cinema@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270412
 SUMMARY:Moonlight Cinema
@@ -58,7 +58,7 @@ URL:https://melbourne.moonlight.com.au/faq
 END:VEVENT
 BEGIN:VEVENT
 UID:manningham-carols-by-candlelight@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20261211T180000
 DTEND;TZID=Australia/Melbourne:20261211T200000
 SUMMARY:Manningham Carols by Candlelight
@@ -70,7 +70,7 @@ URL:https://www.manningham.vic.gov.au/events/manningham-carols-candlelight
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-carnival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261225
 SUMMARY:Christmas Carnival
@@ -81,7 +81,7 @@ URL:https://whatson.melbourne.vic.gov.au/things-to-do/christmas-carnival
 END:VEVENT
 BEGIN:VEVENT
 UID:carols-in-the-park@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20261212T183000
 DTEND;TZID=Australia/Melbourne:20261212T203000
 SUMMARY:Carols in the Park
@@ -92,7 +92,7 @@ URL:https://aprd.boroondara.vic.gov.au/events/carols-park-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ngv-triennial@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270412
 SUMMARY:NGV Triennial
@@ -103,7 +103,7 @@ URL:https://www.ngv.vic.gov.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:whitehorse-carols@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Whitehorse Carols
@@ -116,7 +116,7 @@ URL:https://www.creativewhitehorse.vic.gov.au/carols
 END:VEVENT
 BEGIN:VEVENT
 UID:boxing-day-test-australia-v-new-zealand@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261231
 SUMMARY:Boxing Day Test\, Australia v New Zealand
@@ -130,7 +130,7 @@ URL:https://www.mcg.org.au/events/2026/december/boxing-day-test-day-1-aust
 END:VEVENT
 BEGIN:VEVENT
 UID:bluey-s-big-play-auslan-interpreted-sess@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20261231T123000
 DTEND;TZID=Australia/Melbourne:20261231T143000
 SUMMARY:Bluey's Big Play\, Auslan-interpreted session
@@ -145,7 +145,7 @@ URL:https://www.artscentremelbourne.com.au/whats-on/2027/kids-and-families
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-celebration-zones@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve Celebration Zones
@@ -158,7 +158,7 @@ URL:https://whatson.melbourne.vic.gov.au/things-to-do/new-years-eve
 END:VEVENT
 BEGIN:VEVENT
 UID:queen-vic-market-summer-night-market@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270311
 SUMMARY:Queen Vic Market Summer Night Market
@@ -171,7 +171,7 @@ URL:https://cdn.qvm.com.au/wp-content/uploads/2026/08/QVM_Summer-Night-Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:australian-open-opening-week@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270117
 SUMMARY:Australian Open Opening Week
@@ -183,7 +183,7 @@ URL:https://www.melbournepark.com.au/news/australian-open-2027-your-ultima
 END:VEVENT
 BEGIN:VEVENT
 UID:australian-open-main-draw-ground-pass@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270201
 SUMMARY:Australian Open main draw\, Ground Pass
@@ -196,7 +196,7 @@ URL:https://www.melbournepark.com.au/news/australian-open-2027-your-ultima
 END:VEVENT
 BEGIN:VEVENT
 UID:midsumma-carnival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20270117T110000
 DTEND;TZID=Australia/Melbourne:20270117T130000
 SUMMARY:Midsumma Carnival
@@ -207,7 +207,7 @@ URL:https://www.midsumma.org.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:margaret-preston-exhibition@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270201
 SUMMARY:Margaret Preston exhibition
@@ -221,7 +221,7 @@ URL:https://www.ngv.vic.gov.au/margaret-preston-exhibition-access-guide/
 END:VEVENT
 BEGIN:VEVENT
 UID:midsumma-pride-march@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20270131T103000
 DTEND;TZID=Australia/Melbourne:20270131T123000
 SUMMARY:Midsumma Pride March
@@ -232,7 +232,7 @@ URL:https://www.midsumma.org.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:victoria-s-pride-street-party@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Victoria's Pride Street Party
@@ -243,7 +243,7 @@ URL:https://www.midsumma.org.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:chinatown-lunar-new-year-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20270207T100000
 DTEND;TZID=Australia/Melbourne:20270207T120000
 SUMMARY:Chinatown Lunar New Year Festival
@@ -254,7 +254,7 @@ URL:https://melbournelunarnewyear.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:sidney-myer-free-concerts-mso@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270220
 SUMMARY:Sidney Myer Free Concerts (MSO)
@@ -266,7 +266,7 @@ URL:https://www.mso.com.au/2027-sidney-myer-free-concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:box-hill-chinese-new-year-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20270213T100000
 DTEND;TZID=Australia/Melbourne:20270213T120000
 SUMMARY:Box Hill Chinese New Year Festival
@@ -278,7 +278,7 @@ URL:https://boxhillfestival.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-kilda-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:St Kilda Festival
@@ -290,7 +290,7 @@ URL:https://www.stkildafestival.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-food-and-wine-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270322
 SUMMARY:Melbourne Food and Wine Festival
@@ -302,7 +302,7 @@ URL:https://www.melbournefoodandwine.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-international-comedy-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270419
 SUMMARY:Melbourne International Comedy Festival
@@ -314,7 +314,7 @@ URL:https://www.comedyfestival.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:formula-1-australian-grand-prix@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:Formula 1 Australian Grand Prix
@@ -328,7 +328,7 @@ URL:https://www.ticketmaster.com.au/australiangp/accessible
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-united-nbl-home-games@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20270212
 SUMMARY:Melbourne United (NBL) home games
@@ -343,7 +343,7 @@ URL:https://www.melbourneutd.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:morning-melodies-2027@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20270215T110000
 DTEND;TZID=Australia/Melbourne:20270215T130000
 SUMMARY:Morning Melodies 2027
@@ -358,7 +358,7 @@ URL:https://www.artscentremelbourne.com.au/festival-and-series/morning-mel
 END:VEVENT
 BEGIN:VEVENT
 UID:boroondara-summer-salon@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Boroondara Summer Salon
@@ -370,7 +370,7 @@ URL:https://www.boroondara.vic.gov.au/explore-boroondara/events-and-activi
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-lights-walk-in-the-cbd@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas lights walk in the CBD
@@ -381,7 +381,7 @@ URL:https://www.melbourne.vic.gov.au/christmas-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:scienceworks-low-sensory-sessions@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270207
 SUMMARY:Scienceworks Low Sensory Sessions
@@ -394,7 +394,7 @@ URL:https://museumsvictoria.com.au/scienceworks/whats-on/low-sensory-sessi
 END:VEVENT
 BEGIN:VEVENT
 UID:midsumma-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270208
 SUMMARY:Midsumma Festival
@@ -405,7 +405,7 @@ URL:https://www.midsumma.org.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:laneway-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Laneway Festival
@@ -417,7 +417,7 @@ URL:https://www.lanewayfestival.com/melbourne/home
 END:VEVENT
 BEGIN:VEVENT
 UID:pako-festa@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Pako Festa
@@ -428,7 +428,7 @@ URL:https://pakofesta.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:antipodes-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Antipodes Festival
@@ -439,7 +439,7 @@ URL:https://www.antipodesfestival.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:brickvention-lego-fan-expo@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Brickvention (LEGO fan expo)
@@ -451,7 +451,7 @@ URL:https://www.brickvention.melbourne/
 END:VEVENT
 BEGIN:VEVENT
 UID:geelong-disability-expo@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270307
 SUMMARY:Geelong Disability Expo
@@ -462,7 +462,7 @@ URL:https://www.impactinstitute.com.au/disability-expos/
 END:VEVENT
 BEGIN:VEVENT
 UID:source-kids-disability-expo@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:Source Kids Disability Expo
@@ -474,7 +474,7 @@ URL:https://www.sourcekids.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:zatopek-10-athletics@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20261211T163000
 DTEND;TZID=Australia/Melbourne:20261211T183000
 SUMMARY:Zatopek:10 athletics
@@ -486,7 +486,7 @@ URL:https://www.intix.com/event/ztopek10-2026/information
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-victory-home-games-a-league@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270307
 SUMMARY:Melbourne Victory home games (A-League)
@@ -500,7 +500,7 @@ URL:https://aamipark.com.au/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-city-home-games-a-league@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270410
 SUMMARY:Melbourne City home games (A-League)
@@ -514,7 +514,7 @@ URL:https://aamipark.com.au/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:south-east-melbourne-phoenix-home-games@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270215
 SUMMARY:South East Melbourne Phoenix home games (NBL)
@@ -529,7 +529,7 @@ URL:https://www.semphoenix.com.au/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-aces-baseball-international-ba@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270215
 SUMMARY:Melbourne Aces baseball (International Baseball Showdown)
@@ -545,7 +545,7 @@ URL:https://melbourneaces.com.au/aces-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:big-bash-league-at-the-mcg@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270117
 SUMMARY:Big Bash League at the MCG
@@ -560,7 +560,7 @@ URL:https://www.mcg.org.au/news/2026/july/bbl16-fixture-released
 END:VEVENT
 BEGIN:VEVENT
 UID:vic-open-golf@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270125
 SUMMARY:Vic Open golf
@@ -573,7 +573,7 @@ URL:https://golf.com.au/vic-open
 END:VEVENT
 BEGIN:VEVENT
 UID:cadel-evans-great-ocean-road-race@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270201
 SUMMARY:Cadel Evans Great Ocean Road Race
@@ -587,7 +587,7 @@ URL:https://cadelevansgreatoceanroadrace.com.au/visit/event-and-venue/
 END:VEVENT
 BEGIN:VEVENT
 UID:maurie-plant-meet-athletics@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:Maurie Plant Meet athletics
@@ -599,7 +599,7 @@ URL:https://www.athletics.com.au/event/2027-maurie-plant-meet/
 END:VEVENT
 BEGIN:VEVENT
 UID:150th-anniversary-test-australia-v-engla@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270316
 SUMMARY:150th Anniversary Test\, Australia v England
@@ -614,7 +614,7 @@ URL:https://www.mcg.org.au/events/2027/march/150th-anniversary-test-day-1-
 END:VEVENT
 BEGIN:VEVENT
 UID:melbourne-storm-home-games-nrl@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270412
 SUMMARY:Melbourne Storm home games (NRL)
@@ -627,7 +627,7 @@ URL:https://www.melbournestorm.com.au/draw/
 END:VEVENT
 BEGIN:VEVENT
 UID:afl-round-1@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:AFL Round 1
@@ -642,7 +642,7 @@ URL:https://www.afl.com.au/news/1636322/2027-afl-round-one-fixture-announc
 END:VEVENT
 BEGIN:VEVENT
 UID:rip-curl-pro-bells-beach@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270405
 SUMMARY:Rip Curl Pro Bells Beach
@@ -656,7 +656,7 @@ URL:https://surfingvic.com/rip-curl-pro/
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Avengers: Doomsday
@@ -665,7 +665,7 @@ DESCRIPTION:17 Dec Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-part-three@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Dune: Part Three
@@ -674,7 +674,7 @@ DESCRIPTION:17 Dec Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:jumanji-open-world@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Jumanji: Open World
@@ -683,7 +683,7 @@ DESCRIPTION:26 Dec Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:the-angry-birds-movie-3@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:The Angry Birds Movie 3
@@ -692,7 +692,7 @@ DESCRIPTION:26 Dec Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:werwulf@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf
@@ -701,7 +701,7 @@ DESCRIPTION:1 Jan Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:zac-power@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Zac Power
@@ -710,7 +710,7 @@ DESCRIPTION:7 Jan Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:children-of-blood-and-bone@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Children of Blood and Bone
@@ -719,7 +719,7 @@ DESCRIPTION:21 Jan Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-age-boiling-point@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Ice Age: Boiling Point
@@ -728,7 +728,7 @@ DESCRIPTION:4 Feb Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:cocomelon-the-movie@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Cocomelon: The Movie
@@ -737,7 +737,7 @@ DESCRIPTION:25 Feb Check the official page before you go.
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-part-three-in-imax-70mm@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Dune: Part Three in IMAX 70mm
@@ -751,7 +751,7 @@ URL:https://imaxmelbourne.com.au/movie_pricing/dune-part-three
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-europa-film-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Europa! Europa film festival
@@ -763,7 +763,7 @@ URL:https://www.lidocinemas.com.au/events
 END:VEVENT
 BEGIN:VEVENT
 UID:lifelike-puppets-movies-magic@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270419
 SUMMARY:Lifelike: Puppets\, Movies & Magic
@@ -775,7 +775,7 @@ URL:https://www.acmi.net.au/whats-on/lifelike/
 END:VEVENT
 BEGIN:VEVENT
 UID:colour-see-the-world-in-a-new-light@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270127
 SUMMARY:Colour: See the World in a New Light
@@ -786,7 +786,7 @@ URL:https://museumsvictoria.com.au/scienceworks/whats-on/school-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:starlight-planetarium-show@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270128
 SUMMARY:Starlight planetarium show
@@ -797,7 +797,7 @@ URL:https://museumsvictoria.com.au/scienceworks/whats-on/starlight/
 END:VEVENT
 BEGIN:VEVENT
 UID:acmi-school-holiday-hours@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270127
 SUMMARY:ACMI school holiday hours
@@ -808,7 +808,7 @@ URL:https://www.acmi.net.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:big-summer-read@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270201
 SUMMARY:BIG Summer Read
@@ -820,7 +820,7 @@ URL:https://www.plv.org.au/projects/big-summer-read/
 END:VEVENT
 BEGIN:VEVENT
 UID:suburban-new-year-s-eve-footscray-park-a@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Suburban New Year's Eve: Footscray Park and Greater Dandenong
@@ -832,7 +832,7 @@ URL:https://www.maribyrnong.vic.gov.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-square-open-air-at-the-square@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Fed Square Open Air at the Square
@@ -844,7 +844,7 @@ URL:https://fedsquare.com/events/open-air-at-the-square
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-in-geelong-and-the-floating-ch@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Christmas in Geelong and the Floating Christmas Tree
@@ -856,7 +856,7 @@ URL:https://www.geelongcity.vic.gov.au/whats-happening/news-and-updates/ca
 END:VEVENT
 BEGIN:VEVENT
 UID:adventure-park-christmas-festival-of-lig@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261225
 SUMMARY:Adventure Park Christmas Festival of Lights
@@ -868,7 +868,7 @@ URL:https://www.adventurepark.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:adventure-park-water-park@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270328
 SUMMARY:Adventure Park water park
@@ -880,7 +880,7 @@ URL:https://www.adventurepark.com.au/water-park
 END:VEVENT
 BEGIN:VEVENT
 UID:festival-of-sails@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270127
 SUMMARY:Festival of Sails
@@ -891,7 +891,7 @@ URL:https://festivalofsails.com.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:geelong-contemporary-art-prize@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270301
 SUMMARY:Geelong Contemporary Art Prize
@@ -903,7 +903,7 @@ URL:https://geelonggallery.org.au/exhibitions/2026-geelong-contemporary-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:knox-carols@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Knox Carols
@@ -916,7 +916,7 @@ URL:https://www.knox.vic.gov.au/whats-happening/events-activities-and-fest
 END:VEVENT
 BEGIN:VEVENT
 UID:wyndham-carols@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Wyndham Carols
@@ -928,7 +928,7 @@ URL:https://wyndhamcarols.org.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:casey-carols-and-bayside-carols@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261219
 SUMMARY:Casey Carols and Bayside Carols
@@ -940,7 +940,7 @@ URL:https://www.casey.vic.gov.au/
 END:VEVENT
 BEGIN:VEVENT
 UID:whittlesea-carols-by-candlelight@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Whittlesea Carols by Candlelight
@@ -953,7 +953,7 @@ URL:https://www.whittlesea.vic.gov.au/Things-to-see-and-do/Events/Events-c
 END:VEVENT
 BEGIN:VEVENT
 UID:the-boulevard-christmas-lights@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261225
 SUMMARY:The Boulevard Christmas Lights
@@ -967,7 +967,7 @@ URL:https://www.banyule.vic.gov.au/Events-activities/Whats-on/Community-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-sounds@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270214
 SUMMARY:Summer Sounds
@@ -979,7 +979,7 @@ URL:https://www.hobsonsbay.vic.gov.au/Community/Arts-events-and-culture/Ev
 END:VEVENT
 BEGIN:VEVENT
 UID:carols-at-como-park@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;TZID=Australia/Melbourne:20261213T193000
 DTEND;TZID=Australia/Melbourne:20261213T213000
 SUMMARY:Carols at Como Park
@@ -991,7 +991,7 @@ URL:https://www.stonnington.vic.gov.au/Whats-On/Upcoming-events/Carols-at-
 END:VEVENT
 BEGIN:VEVENT
 UID:frankston-waterfront-festival@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:Frankston Waterfront Festival
@@ -1002,7 +1002,7 @@ URL:https://www.imaginefrankston.com.au/Visit/Events/Waterfront-Festival
 END:VEVENT
 BEGIN:VEVENT
 UID:queen-vic-market-christmas-night-market@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261217
 SUMMARY:Queen Vic Market Christmas Night Market
@@ -1014,7 +1014,7 @@ URL:https://whatson.melbourne.vic.gov.au/things-to-do/the-christmas-night-
 END:VEVENT
 BEGIN:VEVENT
 UID:prahran-mission-christmas-day-lunch@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Prahran Mission Christmas Day Lunch
@@ -1026,7 +1026,7 @@ URL:https://www.givenow.com.au/prahranmissionchristmas
 END:VEVENT
 BEGIN:VEVENT
 UID:frankston-life-community-christmas-lunch@summer-outings-guide
-DTSTAMP:20261211T204947Z
+DTSTAMP:20261211T220823Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Frankston Life Community Christmas Lunch
