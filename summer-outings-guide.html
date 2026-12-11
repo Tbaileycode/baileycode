@@ -672,6 +672,124 @@ html.calm .kind img,html.calm .kind:hover img{transition:none;transform:none}
 body.v-app .hero::before{background-position:0 0,0 0,center 85%}
 @media (max-width:760px){.steps{gap:6px}.steps li{padding:9px 12px 9px 46px}.steps li::before{top:9px}.steps span{display:none}}
 
+/* ===== Redesign round: brand-matched, calmer, room to breathe ===== */
+/* Buttons and tabs: sentence case, body font, pill shape (mono caps kept for small eyebrows only) */
+.vtabs button,.fx-btn,.vb-btn,.seg button,.detail .d-actions a,.detail .d-actions button,.d-bar a,.d-bar button,.btn-gold,.btn-ghost{font:600 15px/1.2 var(--body);letter-spacing:0;text-transform:none;border-radius:999px}
+.vtabs button{padding:10px 18px;white-space:nowrap}
+.seg{border-radius:999px;overflow:hidden}
+.seg button{padding:9px 16px}
+.fx-btn,.vb-btn{padding:10px 18px}
+.btn-gold,.btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;cursor:pointer;text-decoration:none;font-size:16px}
+.btn-gold{background:var(--sea);color:#0a0907;border:1px solid var(--sea);box-shadow:0 8px 30px rgba(212,168,74,.25)}
+.btn-gold:hover{background:var(--sun);border-color:var(--sun)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--sun);color:var(--sun)}
+html.light .btn-gold{color:#fff}
+.hero-cta{display:none}
+body.v-app .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+
+/* Hero: warm gold glow behind the headline, more air */
+body.v-app .hero{padding:44px 28px 34px}
+body.v-app .hero::after{content:"";position:absolute;z-index:-1;left:-10%;top:-30%;width:70%;height:120%;background:radial-gradient(closest-side,rgba(212,168,74,.16),transparent 70%);pointer-events:none}
+html.light body.v-app .hero::after{background:radial-gradient(closest-side,rgba(125,86,0,.10),transparent 70%)}
+body.v-app .hero .vintro{font-size:18px;line-height:1.55;max-width:62ch;margin-top:14px}
+
+/* Stats as a band */
+body.v-app .stats{display:grid;grid-template-columns:repeat(4,minmax(0,170px));gap:0;margin:28px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--surface) 80%,transparent);width:max-content;max-width:100%}
+body.v-app .stats li{flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px;border-left:1px solid var(--line);font-size:13.5px;line-height:1.3}
+body.v-app .stats li:first-child{border-left:0}
+body.v-app .stats b{font-size:32px}
+
+/* Numbered section eyebrows, Kintsugi Studio style */
+.eyebrow-n,.quick > span{font:500 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--sun)}
+.eyebrow-n{margin:30px 0 12px}
+.eyebrow-n span,.quick > span span{color:var(--muted);margin-right:10px}
+body.v-app .vstart .trust{margin-top:22px}
+.quick{margin-top:30px}
+.quick > span{flex-basis:100%;margin:0 0 4px}
+
+/* Steps: a slim row, not boxes */
+.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:0;max-width:1040px}
+.steps li{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0 0 46px}
+.steps li::before{left:0;top:14px;width:30px;height:30px;line-height:30px;background:transparent;color:var(--sun);border:1px solid var(--sun);font:400 16px/30px var(--display)}
+
+/* Photo tiles */
+.kinds{gap:14px;margin-top:0}
+.kind{border-radius:14px}
+
+/* Cards: calmer, more air, one accent */
+.cards{gap:18px!important}
+.card2{padding:22px 22px 20px;border-top:1px solid var(--line);border-radius:14px;gap:8px;transition:border-color .2s ease,transform .2s ease}
+.card2:hover{border-color:color-mix(in srgb,var(--fc,var(--sea)) 60%,var(--line))}
+.card2 .c-open{font-size:22px;line-height:1.2}
+.card2 .badges{margin-top:6px}
+
+/* Detail panel: sticky action bar with Save and booking */
+.detail{border-radius:14px}
+.detail .d-actions{margin:20px 0 6px}
+.detail .d-actions a,.detail .d-actions button{min-height:40px;padding:9px 16px;font-size:14px}
+.d-bar{position:sticky;bottom:-24px;z-index:2;display:flex;gap:10px;align-items:stretch;margin:22px -22px -24px;padding:12px 22px 16px;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.d-bar a,.d-bar button{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 14px;border:1px solid var(--line);background:transparent;color:var(--ink);text-decoration:none;cursor:pointer;text-align:center}
+.d-bar a.primary{background:var(--sea);color:#0a0907;border-color:var(--sea)}
+html.light .d-bar a.primary{color:#fff}
+.d-bar .heart-d[aria-pressed="true"]{color:var(--sea);border-color:var(--sea)}
+.d-bar .heart-d[aria-pressed="true"] .ic{fill:currentColor}
+.detail.sheet .d-bar{bottom:-40px;margin-bottom:-40px;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+.vcount-m{display:none}
+
+/* Full guide: numbered sections */
+#guide-view{counter-reset:sec}
+#guide-view section{counter-increment:sec}
+#guide-view section > .eyebrow::before{content:counter(sec,decimal-leading-zero) "  ·  ";color:var(--muted)}
+
+/* Phones: slim sticky bar, floating plan pill, header scrolls away */
+@media (max-width:760px){
+  .bar{position:static}
+  .viewbar{top:0}
+  .viewbar-in{padding:8px 12px;gap:0}
+  .vtabs{display:flex;width:100%;gap:6px}
+  .vtabs button{flex:1 1 auto;padding:9px 10px;font-size:14px;min-height:40px}
+  .viewbar .vcount{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .vcount-m{display:block;flex-basis:100%;margin:0 0 2px;font-size:15px;color:var(--muted)}
+  .vcount-m b{color:var(--ink)}
+  .vb-actions{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;width:auto;margin:0;padding:6px;gap:6px;flex-wrap:nowrap;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  .vb-actions .vb-btn{flex:0 0 auto;min-height:44px;padding:10px 16px;white-space:nowrap}
+  html.sheet-open .vb-actions,body:not(.v-app) .vb-actions{display:none}
+  .app{padding-bottom:110px}
+  body.v-app .hero{padding:28px 18px 26px}
+  body.v-app .hero .vintro{font-size:16.5px}
+  .hero-cta a,.hero-cta button{flex:1 1 auto}
+  body.v-app .stats{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  body.v-app .stats li{border-left:0;border-top:1px solid var(--line);padding:12px 14px}
+  body.v-app .stats li:nth-child(-n+2){border-top:0}
+  body.v-app .stats li:nth-child(even){border-left:1px solid var(--line)}
+  body.v-app .stats b{font-size:26px}
+  .steps{grid-template-columns:1fr;gap:0}
+  .steps li{padding:12px 0 12px 44px}
+  .steps li::before{top:10px}
+  .card2{padding:20px}
+}
+@media print{.d-bar{position:static;border:0}.vb-actions{display:none!important}}
+/* fixes after first render */
+#guide-view section > .eyebrow::before{content:none}
+#guide-view section .eyebrow::before{content:counter(sec,decimal-leading-zero) "  ·  ";color:var(--muted)}
+#guide-view button,#guide-view .chip,.totop,.areas a{font-family:var(--body);font-weight:600;letter-spacing:0;text-transform:none;border-radius:999px}
+body.v-app .stats{grid-template-columns:repeat(4,minmax(150px,auto))}
+@media (max-width:760px){
+  .viewbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
+  body.v-app .stats{grid-template-columns:1fr 1fr}
+}
+#guide-view section .eyebrow::before{content:none}
+#guide-view section .sec-toggle .grp::before{content:counter(sec,decimal-leading-zero) "  ·  ";color:var(--muted)}
+.detail{scroll-padding-bottom:96px}
+/* detail: scrolling body with a fixed footer bar, so the bar never covers content */
+.detail:has(.d-scroll){display:flex;flex-direction:column;overflow:hidden;padding:0}
+.detail .d-scroll{flex:1 1 auto;min-height:0;overflow:auto;padding:20px 22px 20px;scroll-padding-bottom:24px;position:relative}
+.detail.sheet .d-scroll{padding:18px 22px 20px}
+.d-bar,.detail.sheet .d-bar{position:static;flex:none;margin:0;padding:12px 22px 14px}
+.detail.sheet .d-bar{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+.d-close{font:600 15px/1.2 var(--body);letter-spacing:0;text-transform:none;border-radius:999px;padding:10px 18px}
+
 /* views:css:end */
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://baileycode.com/#org", "name": "Bailey Code", "url": "https://baileycode.com/", "logo": "https://baileycode.com/favicon.svg", "founder": {"@id": "https://baileycode.com/#tony"}}, {"@type": "Person", "@id": "https://baileycode.com/#tony", "name": "Tony Bailey", "url": "https://baileycode.com/", "image": "https://baileycode.com/tony.jpg", "jobTitle": "Founder, Bailey Code", "worksFor": {"@id": "https://baileycode.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bailey Code", "item": "https://baileycode.com/"}, {"@type": "ListItem", "position": 2, "name": "Summer outings guide", "item": "https://baileycode.com/summer-outings-guide"}]}, {"@type": "Article", "@id": "https://baileycode.com/summer-outings-guide#article", "headline": "Melbourne Summer Outings Guide 2026-27", "description": "Free and paid summer outings across Melbourne and Geelong for people with disability, families and support workers. Concession prices, Companion Card, sensory-friendly sessions and wheelchair access.", "author": {"@id": "https://baileycode.com/#tony"}, "publisher": {"@id": "https://baileycode.com/#org"}, "datePublished": "2026-11-18", "dateModified": "2026-12-05", "mainEntityOfPage": "https://baileycode.com/summer-outings-guide", "image": "https://baileycode.com/og.jpg", "inLanguage": "en-AU", "audience": {"@type": "Audience", "audienceType": "People with disability, families, carers and support workers"}, "spatialCoverage": {"@type": "Place", "name": "Melbourne and Geelong, Victoria, Australia"}}]}</script>
@@ -682,14 +800,14 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="/">Bailey<b>Code</b></a><span class="sub">Summer Outings Guide</span>
-    <div class="search"><input id="q" type="search" placeholder="Search events, venues, suburbs" aria-label="Search the guide" autocomplete="off"></div>
+    <div class="search"><input id="q" type="search" placeholder="Search outings" aria-label="Search the guide" autocomplete="off"></div>
   </div>
   <nav class="chipsnav" aria-label="Sections"><a href="#top-picks">Top picks</a><a href="#calendar">Calendar</a><a href="#prices">Prices and Companion Card</a><a href="#deals">Offers and deals</a><a href="#free">Free all summer</a><a href="#sensory">Sensory-friendly</a><a href="#autism-adhd">Autism and ADHD</a><a href="#wheelchair">Wheelchair access</a><a href="#pools">Accessible pools</a><a href="#festivals">Festivals</a><a href="#expos">Expos and fan events</a><a href="#sport">Sport</a><a href="#film">Film and IMAX</a><a href="#museums">Museums and galleries</a><a href="#interests">By interest</a><a href="#regulars">Low-cost and adults</a><a href="#nye-cinemas">NYE and outdoor cinemas</a><a href="#east">Eastern suburbs</a><a href="#geelong">Geelong and coast</a><a href="#more-melbourne">More across Melbourne</a><a href="#more-areas">North, west, south-east</a><a href="#yarra-dandenongs">Yarra Valley, Dandenongs</a><a href="#hot-days">Hot days</a><a href="#transport">Transport</a><a href="#food-relief">Christmas food relief</a><a href="#workers">For support workers</a><a href="#families">For participants and families</a><a href="#share">For coordinators and providers</a><a href="#sources">Where this comes from</a></nav>
 </div>
 <header class="hero" id="top">
   <p class="kicker">Melbourne and Geelong · Summer 2026-27</p>
   <h1>Summer outings, <em>open to everyone.</em></h1>
-  <!-- views:intro --><p class="vintro">A free guide to about 200 summer outings across Melbourne and Geelong, December 2026 to April 2027. Made for people with disability, families, carers and support workers. Every outing links to its official site.</p><div class="vstart"><p class="trust">Independent and free. No venue pays to be listed. Put together and checked by Tony Bailey, a Melbourne disability support worker. Last checked 11 December 2026. <a href="#sources-how-its-checked">How it&#x27;s checked</a></p><ol class="steps"><li><b>Tick what matters</b><span>Free, wheelchair access, quiet, Auslan and more.</span></li><li><b>Tap an outing</b><span>See access details, how to get there and the booking link.</span></li><li><b>Save it to My plan</b><span>Then add it to your calendar, print it or share it.</span></li></ol><div class="quick" role="group" aria-labelledby="quick-l"><span id="quick-l">Quick starts</span><a href="?need=Free&amp;when=week" data-quick>Free this week</a><a href="?need=Free,Wheelchair%20access" data-quick>Free with wheelchair access</a><a href="?need=Sensory-friendly" data-quick>Quiet or sensory</a><a href="?need=Indoors" data-quick>Hot day, indoors</a><a href="?need=Auslan%20or%20captions" data-quick>Auslan or captions</a><a href="?area=Geelong%20and%20coast" data-quick>Geelong</a></div><div class="kinds" id="kinds" role="group" aria-label="Browse by kind of outing"></div></div><!-- /views:intro -->
+  <!-- views:intro --><p class="vintro">A free guide to about 200 summer outings across Melbourne and Geelong, December 2026 to April 2027. Made for people with disability, families, carers and support workers. Every outing links to its official site.</p><div class="hero-cta"><a href="#app-h" class="btn-gold" data-go>Find an outing</a><button type="button" class="btn-ghost" data-plan>Plan my day for me</button></div><div class="vstart"><p class="trust">Independent and free. No venue pays to be listed. Put together and checked by Tony Bailey, a Melbourne disability support worker. Last checked 11 December 2026. <a href="#sources-how-its-checked">How it&#x27;s checked</a></p><p class="eyebrow-n"><span>01</span>How it works</p><ol class="steps"><li><b>Tick what matters</b><span>Free, wheelchair access, quiet, Auslan and more.</span></li><li><b>Tap an outing</b><span>See access details, how to get there and the booking link.</span></li><li><b>Save it to My plan</b><span>Then add it to your calendar, print it or share it.</span></li></ol><div class="quick" role="group" aria-labelledby="quick-l"><span id="quick-l"><span>02</span>Quick starts</span><a href="?need=Free&amp;when=week" data-quick>Free this week</a><a href="?need=Free,Wheelchair%20access" data-quick>Free with wheelchair access</a><a href="?need=Sensory-friendly" data-quick>Quiet or sensory</a><a href="?need=Indoors" data-quick>Hot day, indoors</a><a href="?need=Auslan%20or%20captions" data-quick>Auslan or captions</a><a href="?area=Geelong%20and%20coast" data-quick>Geelong</a></div><p class="eyebrow-n"><span>03</span>Browse by kind</p><div class="kinds" id="kinds" role="group" aria-label="Browse by kind of outing"></div></div><!-- /views:intro -->
   <p class="lede">A free guide to about 200 summer outings across Melbourne and Geelong, from December 2026 to April 2027. It is for people with disability, their families and carers, and the support workers going with them. Every outing links to the official site, and access details come from the venue's own page. Prices and dates were checked on 11 December 2026 and can change, so check the linked site before you book.</p>
   <div class="facts">
     <div class="fact"><b>30</b><span>dated events in the calendar, from late November to April</span></div>
@@ -798,6 +916,7 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
       </div>
     </section>
     <div class="vtools">
+      <p class="vcount-m" id="vcount-m" aria-hidden="true"></p>
       <button type="button" class="fx-btn fx-open" id="fx-open" aria-controls="fx" aria-expanded="false">Filters <span id="fx-n"></span></button>
       <ul class="active-filters" id="fx-active" aria-label="Filters in use"></ul>
       <button type="button" class="fx-btn near" id="near"><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg><span>Near me</span></button>
@@ -3092,7 +3211,7 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
     var d=dist(e);
     return '<li><article class="card2 fam-'+fam(e)+(st.id===e.id?' cur':'')+'"><div class="c-head">'+tico(e)+'<span class="c-type">'+esc(e.type)+'</span></div>'+
       '<button type="button" class="c-open" data-id="'+e.id+'">'+esc(e.title)+'</button>'+
-      '<span class="c-meta">'+meta.join('<br>')+(d!=null?'<br><span class="dist">'+km(d)+'</span>':'')+'</span>'+badges(e,4)+heartBtn(e)+'</article></li>';
+      '<span class="c-meta">'+meta.join('<br>')+(d!=null?'<br><span class="dist">'+km(d)+'</span>':'')+'</span>'+badges(e,3)+heartBtn(e)+'</article></li>';
   }
   function renderFinder(r){
     var ul=$('cards');
@@ -3117,21 +3236,23 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
     if(e.cost)rows.push(['Cost',esc(e.cost)]);
     e.facts.forEach(function(f){if(['When','Date','Ends','Where','Area','Cost','Usual hours'].indexOf(f[0])<0&&f[1]!==e.cost)rows.push([esc(f[0]),esc(f[1])])});
     var other=e.links.filter(function(l){return l.url!==e.url}), on=inMine(e.id);
-    return '<button type="button" class="d-close" data-close>Close</button>'+
+    return '<div class="d-scroll"><button type="button" class="d-close" data-close>Close</button>'+
       '<div class="d-head fam-'+fam(e)+'">'+tico(e)+'<p class="c-type" style="color:var(--fc)">'+esc(e.type)+' · '+esc(e.sectionTitle)+'</p></div>'+
       '<h3 id="d-title" tabindex="-1">'+esc(e.title)+'</h3>'+
       '<dl>'+rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'}).join('')+'</dl>'+
       (e.notes?'<p class="d-notes">'+esc(e.notes)+'</p>':'')+(e.tags.length||!hasAccess(e)?badges(e):'')+goHTML(e)+accessHTML(e)+
       '<div class="d-actions">'+
-        (e.url?'<a class="primary" href="'+esc(e.url)+'" target="_blank" rel="noopener">Official page and booking<span class="sr-only"> (opens in a new tab)</span></a>':'')+
-        '<button type="button" class="heart-d" data-heart="'+e.id+'" aria-pressed="'+on+'">'+icon('heart')+'<span>'+(on?'Saved to my plan':'Save to my plan')+'</span></button>'+
         (e.start?'<button type="button" data-ics="'+e.id+'">'+icon('calplus')+'Add to my calendar</button>':'')+
         (e.lat&&st.view!=='map'?'<button type="button" data-showmap="'+e.id+'">Show on map</button>':'')+
         '<a href="#'+esc(e.section)+'" data-guide>Read in the full guide</a>'+
       '</div>'+
       (other.length?'<p class="lab" style="margin:12px 0 4px">More links</p><ul class="d-links">'+other.map(function(l){return '<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.text)+'</a></li>'}).join('')+'</ul>':'')+
       '<p class="d-check">Checked '+fmtDayLong(e.checked||'2026-12-05').replace(/^\w+ /,'')+' 2026. Times, prices and access can change, so check the official page or phone before you go.</p>'+
-      '<p class="d-check d-more"><button type="button" class="linkish" data-print>'+icon('print')+'Print this outing</button> <a href="mailto:hello@baileycode.com?subject='+encodeURIComponent('Summer outings guide: '+e.title)+'&body='+encodeURIComponent('What has changed or is wrong?\n\n\nOuting: '+e.title+'\nPage: '+location.origin+location.pathname+'?item='+e.id)+'">'+icon('report')+'Report a change</a></p>';
+      '<p class="d-check d-more"><button type="button" class="linkish" data-print>'+icon('print')+'Print this outing</button> <a href="mailto:hello@baileycode.com?subject='+encodeURIComponent('Summer outings guide: '+e.title)+'&body='+encodeURIComponent('What has changed or is wrong?\n\n\nOuting: '+e.title+'\nPage: '+location.origin+location.pathname+'?item='+e.id)+'">'+icon('report')+'Report a change</a></p></div>'+
+      '<div class="d-bar">'+
+        '<button type="button" class="heart-d" data-heart="'+e.id+'" aria-pressed="'+on+'">'+icon('heart')+'<span>'+(on?'Saved to my plan':'Save to my plan')+'</span></button>'+
+        (e.url?'<a class="primary" href="'+esc(e.url)+'" target="_blank" rel="noopener">Official page and booking<span class="sr-only"> (opens in a new tab)</span></a>':'')+
+      '</div>';
   }
   function goHTML(e){
     if(!e.lat)return '';
@@ -3150,7 +3271,7 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
     return '<div class="d-access"><p class="lab">Access, from the official site</p>'+(a.stale?'<p class="d-src">From last year\'s event page. Check this year\'s details before you go.</p>':'')+(rows.length?'<dl>'+rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>'}).join('')+'</dl>':'<p>The official site doesn\'t publish access details. Phone or email them before you go.</p>')+
       (a.source_url?'<p class="d-src"><a href="'+esc(a.source_url)+'" target="_blank" rel="noopener">See the access information on their site<span class="sr-only"> (opens in a new tab)</span></a></p>':'')+'</div>';
   }
-  function emptyDetail(){det.innerHTML='<p class="c-type">Details</p><p class="d-hint">Choose an outing to see when and where it is, the cost, access notes and the booking link.</p>'}
+  function emptyDetail(){det.innerHTML='';det.hidden=true;app.classList.remove('wide-detail')}
   function mode(){if(wideDetail())return 'side';if(st.view==='map'&&window.innerWidth>=1024)return 'list';return 'sheet'}
   function park(){if(det.parentNode!==app)app.insertBefore(det,scrim);det.classList.remove('inlist');$('maplist').hidden=false}
   function markCurrent(id){
@@ -3163,21 +3284,22 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
   function openDetail(id,from){
     var e=byId[id];if(!e)return;
     st.id=id;lastFocus=from||document.activeElement;
-    var m=mode();det.innerHTML=detailHTML(e);det.hidden=false;park();
+    var m=mode();if(m==='side')app.classList.add('wide-detail');det.innerHTML=detailHTML(e);det.hidden=false;park();document.documentElement.classList.toggle('sheet-open',m==='sheet');
     if(m==='list'){var g=document.querySelector('.map-grid');g.insertBefore(det,g.firstChild);det.classList.add('inlist');$('maplist').hidden=true;det.querySelector('[data-close]').textContent='Back to list'}
     var sheet=m==='sheet';det.classList.toggle('sheet',sheet);scrim.classList.toggle('on',sheet);
     if(sheet){det.setAttribute('role','dialog');det.setAttribute('aria-modal','true');document.documentElement.style.overflow='hidden'}
     else{det.removeAttribute('role');det.removeAttribute('aria-modal');document.documentElement.style.overflow=''}
     markCurrent(id);
     if(st.view==='map')highlightPin(e);
-    $('d-title').focus({preventScroll:m==='side'});det.scrollTop=0;pushURL(true);
+    $('d-title').focus({preventScroll:m==='side'});det.scrollTop=0;var ds=det.querySelector('.d-scroll');if(ds)ds.scrollTop=0;pushURL(true);
+    if(m==='side'){var dr=det.getBoundingClientRect();if(dr.top>window.innerHeight-120||dr.bottom<120)det.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'})}
   }
   function closeDetail(){
     if(det.hidden)return;
     var m=det.classList.contains('sheet')?'sheet':det.classList.contains('inlist')?'list':'side';
     var prev=st.id;st.id='';park();
     if(wideDetail())emptyDetail();else det.hidden=true;
-    det.classList.remove('sheet');scrim.classList.remove('on');document.documentElement.style.overflow='';
+    det.classList.remove('sheet');scrim.classList.remove('on');document.documentElement.style.overflow='';document.documentElement.classList.remove('sheet-open');
     det.removeAttribute('role');det.removeAttribute('aria-modal');markCurrent('');
     [].forEach.call(document.querySelectorAll('.pin.on'),function(p){p.classList.remove('on')});
     var li=m==='list'&&$('maplist').querySelector('[data-id="'+prev+'"]');
@@ -3451,7 +3573,7 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
   var KIND_ORDER=['water','outdoors','events','music','culture','sport','support'];
   var kindsBox=$('kinds');
   function syncKinds(){if(!kindsBox)return;[].forEach.call(kindsBox.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-kind')===st.kind))})}
-  function toResults(){var t=$('app-h');if(t&&t.getBoundingClientRect().top>window.innerHeight*0.6)t.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
+  function toResults(){var t=$(st.view==='finder'?'view-finder':'app-h');if(t)t.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
   if(kindsBox){
     kindsBox.innerHTML=KIND_ORDER.map(function(k){var n=LIST.filter(function(e){return fam(e)===k}).length;return '<button type="button" class="kind k-'+k+'" data-kind="'+k+'" aria-pressed="false"><img src="/img/outings/'+k+'.webp" alt="" width="320" height="200" loading="lazy" decoding="async"><span class="k-t">'+esc(FAMNAME[k])+'</span><span class="k-n">'+n+' outings</span></button>'}).join('');
     kindsBox.addEventListener('click',function(e){var b=e.target.closest('[data-kind]');if(!b)return;var k=b.getAttribute('data-kind');st.kind=st.kind===k?'':k;syncKinds();if(st.view==='guide')setView('finder');else update();pushURL();toResults()});
@@ -3460,13 +3582,18 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
     var p=new URLSearchParams(a.getAttribute('href').slice(1));
     st.need=(p.get('need')||'').split(',').filter(function(x){return NEEDS.some(function(n){return n[0]===x})});
     st.when=p.get('when')||'any';st.area=p.get('area')||'';st.type='';st.kind='';st.cool=false;clearQ();syncControls();
-    if(st.view!=='finder')setView('finder');else update();pushURL();$('app-h').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});$('app-h').focus({preventScroll:true})});
+    if(st.view!=='finder')setView('finder');else update();pushURL();$('app-h').focus({preventScroll:true});toResults()});
+
+  document.addEventListener('click',function(e){
+    var g=e.target.closest&&e.target.closest('[data-go]');if(g){e.preventDefault();if(st.view!=='finder')setView('finder');$('app-h').focus({preventScroll:true});toResults();return}
+    var pl=e.target.closest&&e.target.closest('[data-plan]');if(pl){e.preventDefault();$('plan-open').click()}
+  });
 
   // ----- header stats that count up once
   function STATS(){
     var h=document.querySelector('.hero .vintro');if(!h)return;
     var s=[[LIST.length,'outings'],[LIST.filter(function(e){return e.tags.indexOf('Free')>=0}).length,'free'],[LIST.filter(function(e){return e.tags.indexOf('Wheelchair access')>=0}).length,'with wheelchair access'],[LIST.filter(function(e){return e.tags.indexOf('Sensory-friendly')>=0}).length,'quiet or sensory-friendly']];
-    var ul=document.createElement('ul');ul.className='stats';ul.innerHTML=s.map(function(x){return '<li><b data-n="'+x[0]+'">'+x[0]+'</b>'+x[1]+'</li>'}).join('');h.after(ul);
+    var ul=document.createElement('ul');ul.className='stats';ul.innerHTML=s.map(function(x){return '<li><b data-n="'+x[0]+'">'+x[0]+'</b>'+x[1]+'</li>'}).join('');(document.querySelector('.hero .hero-cta')||h).after(ul);
     if(RM||!body.classList.contains('v-app'))return;
     var bs=ul.querySelectorAll('b');bs.forEach(function(b){b.setAttribute('aria-hidden','true');b.insertAdjacentHTML('afterend','<span class="sr-only">'+b.getAttribute('data-n')+'</span>');b.textContent='0'});
     var t0=null;function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900),k=1-Math.pow(1-p,3);bs.forEach(function(b){b.textContent=Math.round(+b.getAttribute('data-n')*k)});if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step);
@@ -3475,10 +3602,12 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
   // ----- update
   function update(){
     var r=results();counts();activeChips();
-    $('today').hidden=st.view!=='finder';
+    var filtering=st.need.length||st.when!=='any'||st.area||st.type||st.kind||st.q||st.cool;
+    $('today').hidden=st.view!=='finder'||!!filtering;
     if(st.view==='finder'){renderStrip();renderFinder(r)}
     if(st.view==='map')renderMap(r);
     if(st.view==='calendar')renderCal(r);
+    var vm=$('vcount-m');if(vm)vm.innerHTML='<b>'+r.length+'</b> '+(r.length===1?'outing':'outings')+(r.length<LIST.length?' match your filters':'');
     $('vcount').innerHTML=st.view==='guide'?'':'<b>'+r.length+'</b> '+(r.length===1?'outing matches':'outings match')+(r.length<LIST.length?' your filters':'');
     $('fx-show').textContent='Show '+r.length+' result'+(r.length===1?'':'s');
     pushURL(true);
@@ -3529,8 +3658,8 @@ body.v-app .hero::before{background-position:0 0,0 0,center 85%}
   window.addEventListener('hashchange',function(){var t=document.getElementById(location.hash.slice(1));if(t&&guide.contains(t)&&st.view!=='guide')setView('guide',{silent:true})});
   var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){
     var b=document.querySelector('.bar'),vb=$('viewbar');
-    document.documentElement.style.setProperty('--barh',(b?b.offsetHeight:58)+'px');document.documentElement.style.setProperty('--vbh',(vb?vb.offsetHeight:58)+'px');
-    if(st.view!=='guide'){var w=wideDetail();app.classList.toggle('wide-detail',w);if(w){det.classList.remove('sheet');scrim.classList.remove('on');document.documentElement.style.overflow='';det.hidden=false;if(!st.id)emptyDetail()}else if(!det.classList.contains('sheet')&&!det.classList.contains('inlist')&&!st.id)det.hidden=true}
+    document.documentElement.style.setProperty('--barh',(b&&getComputedStyle(b).position==='sticky'?b.offsetHeight:0)+'px');document.documentElement.style.setProperty('--vbh',(vb?vb.offsetHeight:58)+'px');
+    if(st.view!=='guide'){var w=wideDetail()&&!!st.id;app.classList.toggle('wide-detail',w);if(w){det.classList.remove('sheet');scrim.classList.remove('on');document.documentElement.style.overflow='';det.hidden=false;if(!st.id)emptyDetail()}else if(!det.classList.contains('sheet')&&!det.classList.contains('inlist')&&!st.id)det.hidden=true}
     if(map)map.invalidateSize();
   },120)});
   window.addEventListener('beforeprint',function(){if(st.view!=='guide'&&!body.classList.contains('print-one'))body.classList.remove('v-app')});
