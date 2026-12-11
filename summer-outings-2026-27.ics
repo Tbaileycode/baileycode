@@ -1,0 +1,883 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Melbourne Summer Outings Guide//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Melbourne summer outings 2026-27
+X-WR-TIMEZONE:Australia/Melbourne
+BEGIN:VTIMEZONE
+TZID:Australia/Melbourne
+BEGIN:STANDARD
+DTSTART:19700405T030000
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+TZOFFSETFROM:+1100
+TZOFFSETTO:+1000
+TZNAME:AEST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19701004T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=1SU
+TZOFFSETFROM:+1000
+TZOFFSETTO:+1100
+TZNAME:AEDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:myer-christmas-windows@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270106
+SUMMARY:Myer Christmas Windows
+LOCATION:Bourke St Mall\, CBD
+DESCRIPTION:7 Nov to 5 Jan Free Flat footpath viewing. Quieter on weekday 
+ mornings. Check the official page before you go.
+URL:https://www.myer.com.au/mychristmas/christmas-windows
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-s-christmas-festival-and-chris@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261226
+SUMMARY:Melbourne's Christmas Festival and Christmas Square
+LOCATION:Fed Square and CBD
+DESCRIPTION:27 Nov to 25 Dec Free No booking. Town Hall projections 9 to 1
+ 1pm from 4 Dec. The Christmas Magic Mirror at Southgate is listed as rela
+ xed and low sensory. Check the official page before you go.
+URL:https://www.melbourne.vic.gov.au/christmas-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:moonlight-cinema@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270412
+SUMMARY:Moonlight Cinema
+LOCATION:Royal Botanic Gardens\, Central Lawn
+DESCRIPTION:2 Dec to 11 Apr One price One ticket price for all ages. Eveni
+ ng lawn seating. A carer with a Companion Card gets free general admissio
+ n. Check the official page before you go.
+URL:https://melbourne.moonlight.com.au/faq
+END:VEVENT
+BEGIN:VEVENT
+UID:manningham-carols-by-candlelight@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20261211T180000
+DTEND;TZID=Australia/Melbourne:20261211T200000
+SUMMARY:Manningham Carols by Candlelight
+LOCATION:Ruffey Lake Park\, Doncaster
+DESCRIPTION:Fri 11 Dec\, 6 to 10pm Free Free but ticketed. Register online
+ . Check the official page before you go.
+URL:https://www.manningham.vic.gov.au/events/manningham-carols-candlelight
+ -2026
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-carnival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas Carnival
+LOCATION:Birrarung Marr\, CBD
+DESCRIPTION:11 to 24 Dec Free entry Daily 2 to 10:30pm. No booking. Rides 
+ and food cost extra. Check the official page before you go.
+URL:https://whatson.melbourne.vic.gov.au/things-to-do/christmas-carnival
+END:VEVENT
+BEGIN:VEVENT
+UID:carols-in-the-park@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20261212T183000
+DTEND;TZID=Australia/Melbourne:20261212T203000
+SUMMARY:Carols in the Park
+LOCATION:Macleay Park\, North Balwyn
+DESCRIPTION:Sat 12 Dec\, 6:30 to 9:15pm Free Fireworks at the end\, so pla
+ n for noise. Check the official page before you go.
+URL:https://aprd.boroondara.vic.gov.au/events/carols-park-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:ngv-triennial@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270412
+SUMMARY:NGV Triennial
+LOCATION:NGV International\, St Kilda Rd
+DESCRIPTION:13 Dec to 11 Apr Free Whole-gallery exhibition. Air-conditione
+ d. Check the official page before you go.
+URL:https://www.ngv.vic.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:whitehorse-carols@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Whitehorse Carols
+LOCATION:Whitehorse Civic Centre precinct\, Nunawading
+DESCRIPTION:Sat 19 Dec Free Activities from 5:30pm\, performances 6:30 to 
+ 9:30pm. No booking. Auslan on stage\, quiet space\, accessible viewing ar
+ ea and Changing Places at The Round. Check the official page before you g
+ o.
+URL:https://www.creativewhitehorse.vic.gov.au/carols
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-day-test-australia-v-new-zealand@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261231
+SUMMARY:Boxing Day Test\, Australia v New Zealand
+LOCATION:MCG
+DESCRIPTION:26 to 30 Dec\, 10:30am Check Ticketek Public prices are only s
+ hown on Ticketek. Gate 3B is the accessible entry\, and a free mobility s
+ huttle runs from Richmond and Jolimont stations. Days 3 and 4 are quieter
+  than Day 1. Check the official page before you go.
+URL:https://www.mcg.org.au/events/2026/december/boxing-day-test-day-1-aust
+ ralia-v-new-zealand
+END:VEVENT
+BEGIN:VEVENT
+UID:bluey-s-big-play-auslan-interpreted-sess@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20261231T123000
+DTEND;TZID=Australia/Melbourne:20261231T143000
+SUMMARY:Bluey's Big Play\, Auslan-interpreted session
+LOCATION:Arts Centre Melbourne\, Southbank
+DESCRIPTION:Thu 31 Dec\, 12:30pm From $69.90 Auslan-interpreted at 12:30pm
+ . To sit near the interpreter\, enter the code AUSLAN when booking. Compa
+ nion Card\, wheelchair access and assistive hearing. The show has strobe 
+ lighting\, haze and loud noises. 50 minutes. NYE road closures nearby\, s
+ o allow extra travel time. Check the official page before you go.
+URL:https://www.artscentremelbourne.com.au/whats-on/2027/kids-and-families
+ /blueys-big-play
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-s-eve-celebration-zones@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Celebration Zones
+LOCATION:City of Melbourne parks
+DESCRIPTION:Thu 31 Dec Free Free\, alcohol-free Celebration Zones at Dockl
+ ands\, Flagstaff Gardens\, Kings Domain and Treasury Gardens. Family fire
+ works 9:30pm in the zones\, rooftop fireworks at midnight. Check the offi
+ cial page before you go.
+URL:https://whatson.melbourne.vic.gov.au/things-to-do/new-years-eve
+END:VEVENT
+BEGIN:VEVENT
+UID:queen-vic-market-summer-night-market@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270311
+SUMMARY:Queen Vic Market Summer Night Market
+LOCATION:Queen Victoria Market
+DESCRIPTION:Wednesdays 6 Jan to 10 Mar\, 5 to 10pm Free entry Dates are fr
+ om the trader pack. Check the public listing. Crowded after 6:30pm. Check
+  the official page before you go.
+URL:https://cdn.qvm.com.au/wp-content/uploads/2026/08/QVM_Summer-Night-Mar
+ ket-Info-Pack_2027.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-opening-week@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+SUMMARY:Australian Open Opening Week
+LOCATION:Melbourne Park
+DESCRIPTION:11 to 16 Jan From $10 Cheapest way to see the tennis. Child $5
+ . Check the official page before you go.
+URL:https://www.melbournepark.com.au/news/australian-open-2027-your-ultima
+ te-guide/
+END:VEVENT
+BEGIN:VEVENT
+UID:australian-open-main-draw-ground-pass@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+SUMMARY:Australian Open main draw\, Ground Pass
+LOCATION:Melbourne Park
+DESCRIPTION:17 to 31 Jan From $49 The early-bird price ended 30 Nov\, so c
+ heck the current price. Daily Ground Passes are capped this year\, so boo
+ k ahead. Check the official page before you go.
+URL:https://www.melbournepark.com.au/news/australian-open-2027-your-ultima
+ te-guide/
+END:VEVENT
+BEGIN:VEVENT
+UID:midsumma-carnival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20270117T110000
+DTEND;TZID=Australia/Melbourne:20270117T130000
+SUMMARY:Midsumma Carnival
+LOCATION:Alexandra Gardens
+DESCRIPTION:Sun 17 Jan\, 11am to 9pm Free The full Midsumma program is on 
+ the festival site. Check the official page before you go.
+URL:https://www.midsumma.org.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:margaret-preston-exhibition@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270201
+SUMMARY:Margaret Preston exhibition
+LOCATION:NGV Australia\, Fed Square
+DESCRIPTION:Until 31 Jan $35 NGV publishes an access guide for this show. 
+ The access guide lists the $33 rate for Seniors Card holders on Wednesday
+ s\, and concession pricing for Carer Card holders. Collect the companion 
+ ticket at the Information Desk\, no booking needed. Check the official pa
+ ge before you go.
+URL:https://www.ngv.vic.gov.au/margaret-preston-exhibition-access-guide/
+END:VEVENT
+BEGIN:VEVENT
+UID:midsumma-pride-march@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20270131T103000
+DTEND;TZID=Australia/Melbourne:20270131T123000
+SUMMARY:Midsumma Pride March
+LOCATION:Fitzroy St\, St Kilda
+DESCRIPTION:Sun 31 Jan\, from 10:30am Free Large crowds. Check the officia
+ l page before you go.
+URL:https://www.midsumma.org.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:victoria-s-pride-street-party@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Victoria's Pride Street Party
+LOCATION:Gertrude and Smith Sts\, Fitzroy
+DESCRIPTION:Sun 7 Feb Free Closes Midsumma. Check the official page before
+  you go.
+URL:https://www.midsumma.org.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:chinatown-lunar-new-year-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20270207T100000
+DTEND;TZID=Australia/Melbourne:20270207T120000
+SUMMARY:Chinatown Lunar New Year Festival
+LOCATION:Little Bourke St\, CBD
+DESCRIPTION:Sun 7 Feb\, 10am to 9pm Free Year of the Goat begins 6 Feb. Fi
+ recrackers and drums are loud. Check the official page before you go.
+URL:https://melbournelunarnewyear.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:sidney-myer-free-concerts-mso@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270220
+SUMMARY:Sidney Myer Free Concerts (MSO)
+LOCATION:Sidney Myer Music Bowl
+DESCRIPTION:Fri 12\, Sat 13\, Thu 18\, Fri 19 Feb\, 7:30pm Free Four free 
+ concerts this year. No booking. Gates 5:30pm\, first in. Bring a picnic. 
+ Check the official page before you go.
+URL:https://www.mso.com.au/2027-sidney-myer-free-concerts
+END:VEVENT
+BEGIN:VEVENT
+UID:box-hill-chinese-new-year-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20270213T100000
+DTEND;TZID=Australia/Melbourne:20270213T120000
+SUMMARY:Box Hill Chinese New Year Festival
+LOCATION:Box Hill
+DESCRIPTION:Sat 13 Feb\, 10am to 11pm Free Bank St\, Box Hill. Local for t
+ he east\, go in the morning for smaller crowds. Check the official page b
+ efore you go.
+URL:https://boxhillfestival.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-kilda-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:St Kilda Festival
+LOCATION:St Kilda foreshore
+DESCRIPTION:Sat 20 and Sun 21 Feb Free Saturday (First Peoples First) is t
+ he calmer day. Sunday is very large. Check the official page before you g
+ o.
+URL:https://www.stkildafestival.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-food-and-wine-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270322
+SUMMARY:Melbourne Food and Wine Festival
+LOCATION:Across Melbourne and Victoria
+DESCRIPTION:5 to 21 Mar Varies Events range from free to ticketed. Check e
+ ach event's page for access and price. Check the official page before you
+  go.
+URL:https://www.melbournefoodandwine.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-international-comedy-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270419
+SUMMARY:Melbourne International Comedy Festival
+LOCATION:CBD venues and Palais Theatre\, St Kilda
+DESCRIPTION:24 Mar to 18 Apr Varies Relaxed\, Auslan and captioned shows u
+ sually appear in the program closer to the festival. Check the festival's
+  access page from February. Check the official page before you go.
+URL:https://www.comedyfestival.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:formula-1-australian-grand-prix@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Formula 1 Australian Grand Prix
+LOCATION:Albert Park
+DESCRIPTION:Thu 1 to Sun 4 Apr Park pass from $45 (Thu) Accessible platfor
+ ms for wheelchair users and a companion at the Jones Grandstand (Gate 1)\
+ , Schumacher Grandstand and the covered Turn 12 platform (both Gate 10). 
+ An accessible shuttle runs around the circuit. Very loud: bring ear defen
+ ders. Check the official page before you go.
+URL:https://www.ticketmaster.com.au/australiangp/accessible
+END:VEVENT
+BEGIN:VEVENT
+UID:melbourne-united-nbl-home-games@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270212
+SUMMARY:Melbourne United (NBL) home games
+LOCATION:John Cain Arena
+DESCRIPTION:Sun 6 Dec\, Sat 12 Dec\, Wed 23 Dec\, Sun 7 Feb\, Thu 11 Feb $
+ 42 Senior $32\, child $22\, under 3 free. Top seats up to $145. Tickets t
+ hrough the club site. Adult $42\, concession $32\, child $22. Companion C
+ ard accepted. Indoor\, about two hours\, loud music and crowd\, with quie
+ t spaces listed. South East Melbourne Phoenix also play here. Check the o
+ fficial page before you go.
+URL:https://www.melbourneutd.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:morning-melodies-2027@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20270215T110000
+DTEND;TZID=Australia/Melbourne:20270215T130000
+SUMMARY:Morning Melodies 2027
+LOCATION:Southbank
+DESCRIPTION:From Mon 15 Feb\, 11am and 1:30pm $36\, groups of four or more
+  $28 each groups of four or more pay $28 each instead of $36. Tickets and
+  group bookings are open now. Daytime one-hour concerts at Hamer Hall. Su
+ its participants who prefer daytime outings. Tickets on sale now. Check t
+ he official page before you go.
+URL:https://www.artscentremelbourne.com.au/festival-and-series/morning-mel
+ odies/2027-program
+END:VEVENT
+BEGIN:VEVENT
+UID:boroondara-summer-salon@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Boroondara Summer Salon
+LOCATION:Town Hall Gallery\, Hawthorn
+DESCRIPTION:23 Jan Town Hall Gallery\, Hawthorn: free\, to 23 Jan. Check t
+ he official page before you go.
+URL:https://www.boroondara.vic.gov.au/explore-boroondara/events-and-activi
+ ties
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-lights-walk-in-the-cbd@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas lights walk in the CBD
+LOCATION:CBD
+DESCRIPTION:25 Dec (to 25 Dec) and Myer Windows (to 5 Jan). Check the offi
+ cial page before you go.
+URL:https://www.melbourne.vic.gov.au/christmas-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:scienceworks-low-sensory-sessions@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270207
+SUMMARY:Scienceworks Low Sensory Sessions
+LOCATION:Spotswood
+DESCRIPTION:First Saturday of each month (5 Dec\, 2 Jan\, 6 Feb) Adult $15
+ \, concession free Lower sound and light\, fewer people\, sensory maps an
+ d social stories. Check the official page before you go.
+URL:https://museumsvictoria.com.au/scienceworks/whats-on/low-sensory-sessi
+ ons/
+END:VEVENT
+BEGIN:VEVENT
+UID:midsumma-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270208
+SUMMARY:Midsumma Festival
+LOCATION:Citywide
+DESCRIPTION:17 Jan to 7 Feb Many free events Carnival 17 Jan\, Pride March
+  31 Jan\, Street Party 7 Feb. Check the official page before you go.
+URL:https://www.midsumma.org.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:laneway-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Laneway Festival
+LOCATION:Flemington Park
+DESCRIPTION:Fri 19 Feb From $239.90 Large\, loud and expensive. For keen f
+ ans only. Check age limits and accessible viewing. Check the official pag
+ e before you go.
+URL:https://www.lanewayfestival.com/melbourne/home
+END:VEVENT
+BEGIN:VEVENT
+UID:pako-festa@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Pako Festa
+LOCATION:Pakington St\, Geelong West
+DESCRIPTION:Sat 27 Feb Free Day trip. Stalls 9am to 5pm\, parade 11am. Che
+ ck the official page before you go.
+URL:https://pakofesta.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:antipodes-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Antipodes Festival
+LOCATION:Lonsdale St\, CBD
+DESCRIPTION:27 and 28 Feb Free Program and hours to come on the festival s
+ ite. Check the official page before you go.
+URL:https://www.antipodesfestival.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:brickvention-lego-fan-expo@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Brickvention (LEGO fan expo)
+LOCATION:Royal Exhibition Building\, Carlton
+DESCRIPTION:Sat 16 and Sun 17 Jan Ticketed\, timed sessions Sessions sell 
+ out. Book early. Strong pick for LEGO fans. Check the official page befor
+ e you go.
+URL:https://www.brickvention.melbourne/
+END:VEVENT
+BEGIN:VEVENT
+UID:geelong-disability-expo@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:Geelong Disability Expo
+LOCATION:Geelong Arena
+DESCRIPTION:5 and 6 Mar Check Just outside summer. Check the official page
+  before you go.
+URL:https://www.impactinstitute.com.au/disability-expos/
+END:VEVENT
+BEGIN:VEVENT
+UID:source-kids-disability-expo@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270404
+SUMMARY:Source Kids Disability Expo
+LOCATION:MCEC
+DESCRIPTION:Fri 2 and Sat 3 Apr Check For children\, teens and young adult
+ s. Check the Source Kids site for final dates. Check the official page be
+ fore you go.
+URL:https://www.sourcekids.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:zatopek-10-athletics@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20261211T163000
+DTEND;TZID=Australia/Melbourne:20261211T183000
+SUMMARY:Zatopek:10 athletics
+LOCATION:Lakeside Stadium\, Albert Park
+DESCRIPTION:Fri 11 Dec\, from 4:30pm Australia's 10\,000m championship. Ge
+ neral admission\, tickets through INTIX. Check the official page before y
+ ou go.
+URL:https://www.intix.com/event/ztopek10-2026/information
+END:VEVENT
+BEGIN:VEVENT
+UID:a-league-victory-v-newcastle-then-city-v@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261220
+SUMMARY:A-League: Victory v Newcastle\, then City v Victory
+LOCATION:AAMI Park
+DESCRIPTION:Sat 12 Dec and Sat 19 Dec\, 7:40pm The derby on 19 Dec is the 
+ bigger\, louder crowd\, with a women's game at 5pm first. Tickets through
+  AAMI Park. Check the official page before you go.
+URL:https://aamipark.com.au/event/melbourne-city-fc-vs-melbourne-victory-r
+ ound-9-2026-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:avengers-doomsday@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Avengers: Doomsday
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:17 Dec Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:dune-part-three@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Dune: Part Three
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:17 Dec Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:jumanji-open-world@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Jumanji: Open World
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:26 Dec Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:the-angry-birds-movie-3@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:26 Dec Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:werwulf@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Werwulf
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:1 Jan Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:zac-power@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Zac Power
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:7 Jan Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:children-of-blood-and-bone@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Children of Blood and Bone
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:21 Jan Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:ice-age-boiling-point@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Ice Age: Boiling Point
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:4 Feb Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:cocomelon-the-movie@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Cocomelon: The Movie
+LOCATION:Cinemas across Melbourne
+DESCRIPTION:25 Feb Check the official page before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:dune-part-three-in-imax-70mm@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Dune: Part Three in IMAX 70mm
+LOCATION:Carlton
+DESCRIPTION:Thursday 17 December opens Thursday 17 December. IMAX Melbourn
+ e is the only Australian cinema showing it on 70mm film\, so sessions wil
+ l book out. Free and complimentary tickets are not accepted for it until 
+ 31 January\, so ask how that affects Companion Card tickets. Check the of
+ ficial page before you go.
+URL:https://imaxmelbourne.com.au/movie_pricing/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-europa-film-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Europa! Europa film festival
+LOCATION:Hawthorn
+DESCRIPTION:19 February at Lido\, Classic and Cameo cinemas ran from 19 Fe
+ bruary in 2026. 2027 dates not announced\, so watch the Lido events page.
+  Check the official page before you go.
+URL:https://www.lidocinemas.com.au/events
+END:VEVENT
+BEGIN:VEVENT
+UID:lifelike-puppets-movies-magic@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270419
+SUMMARY:Lifelike: Puppets\, Movies & Magic
+LOCATION:ACMI
+DESCRIPTION:20 Nov to 18 Apr Ticketed Film puppets and animatronics\, incl
+ uding E.T. and Jim Henson characters. Prices on the ACMI ticket page. Che
+ ck the official page before you go.
+URL:https://www.acmi.net.au/whats-on/lifelike/
+END:VEVENT
+BEGIN:VEVENT
+UID:colour-see-the-world-in-a-new-light@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270127
+SUMMARY:Colour: See the World in a New Light
+LOCATION:Scienceworks
+DESCRIPTION:To 26 Jan $8 to $25 on top of entry Hands-on. Free colour work
+ shops in school holidays. Check the official page before you go.
+URL:https://museumsvictoria.com.au/scienceworks/whats-on/school-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:starlight-planetarium-show@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270128
+SUMMARY:Starlight planetarium show
+LOCATION:Scienceworks
+DESCRIPTION:To 27 Jan $8 to $25 Dark room\, reclined seating. Check the of
+ ficial page before you go.
+URL:https://museumsvictoria.com.au/scienceworks/whats-on/starlight/
+END:VEVENT
+BEGIN:VEVENT
+UID:acmi-school-holiday-hours@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270127
+SUMMARY:ACMI school holiday hours
+LOCATION:Fed Square
+DESCRIPTION:19 Dec to 26 Jan Free entry Open 10am to 6pm daily. Workshops 
+ cost extra. Check the official page before you go.
+URL:https://www.acmi.net.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-summer-read@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270201
+SUMMARY:BIG Summer Read
+LOCATION:Every Victorian public library
+DESCRIPTION:1 Dec to 31 Jan a free reading challenge for ages 0 to 18 at e
+ very Victorian public library\, 1 December to 31 January\, on paper or on
+ line. Check the official page before you go.
+URL:https://www.plv.org.au/projects/big-summer-read/
+END:VEVENT
+BEGIN:VEVENT
+UID:suburban-new-year-s-eve-footscray-park-a@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Suburban New Year's Eve: Footscray Park and Greater Dandenong
+LOCATION:Footscray Park and Greater Dandenong
+DESCRIPTION:Thu 31 Dec Suburban options are listed for Footscray Park ( Ma
+ ribyrnong) and Greater Dandenong. Check each council for 2026 times. Chec
+ k the official page before you go.
+URL:https://www.maribyrnong.vic.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:fed-square-open-air-at-the-square@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Fed Square Open Air at the Square
+LOCATION:4 Feb to 8 Mar 2027\, free
+DESCRIPTION:4 Feb to 8 Mar 2027 screens free films outdoors on some summer
+  nights. 4 Feb to 8 Mar 2027\, free. Music\, outdoor cinema and street pa
+ rties. Wheelchair accessible. Check the official page before you go.
+URL:https://fedsquare.com/events/open-air-at-the-square
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-in-geelong-and-the-floating-ch@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Christmas in Geelong and the Floating Christmas Tree
+LOCATION:Steampacket Quay\, Geelong waterfront
+DESCRIPTION:Nightly to 7 Jan Free The tree light show plays through the ev
+ ening. Flat waterfront paths. Check the official page before you go.
+URL:https://www.geelongcity.vic.gov.au/whats-happening/news-and-updates/ca
+ rols-and-floating-tree-together-again-to-launch-christmas-geelong
+END:VEVENT
+BEGIN:VEVENT
+UID:adventure-park-christmas-festival-of-lig@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261225
+SUMMARY:Adventure Park Christmas Festival of Lights
+LOCATION:Wallington
+DESCRIPTION:21 Nov to 24 Dec\, selected nights 6 to 10pm From $44.50 onlin
+ e Under 90cm free. No concession or Companion Card policy found\, so phon
+ e first. Check the official page before you go.
+URL:https://www.adventurepark.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:adventure-park-water-park@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270328
+SUMMARY:Adventure Park water park
+LOCATION:Wallington
+DESCRIPTION:21 Nov to 27 Mar From $69 (122cm and over)\, $54 (90 to 121cm)
+ \, senior $45 Hot\, busy and loud on peak days. Check the official page b
+ efore you go.
+URL:https://www.adventurepark.com.au/water-park
+END:VEVENT
+BEGIN:VEVENT
+UID:festival-of-sails@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270127
+SUMMARY:Festival of Sails
+LOCATION:Geelong waterfront and Royal Geelong Yacht Club
+DESCRIPTION:23 to 26 Jan Free Saturday fireworks\, RAAF display\, free com
+ e-and-try sailing. Check the official page before you go.
+URL:https://festivalofsails.com.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:geelong-contemporary-art-prize@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270301
+SUMMARY:Geelong Contemporary Art Prize
+LOCATION:Geelong Gallery
+DESCRIPTION:To 28 Feb Free Open daily 10am to 5pm. Check the official page
+  before you go.
+URL:https://geelonggallery.org.au/exhibitions/2026-geelong-contemporary-ar
+ t-prize/
+END:VEVENT
+BEGIN:VEVENT
+UID:knox-carols@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Knox Carols
+LOCATION:Ferntree Gully
+DESCRIPTION:Sat 12 Dec Sat 12 Dec\, 4:30 to 9:30pm\, Wally Tew Reserve\, F
+ erntree Gully. Free\, alcohol and smoke free\, assistance dogs welcome. C
+ heck the official page before you go.
+URL:https://www.knox.vic.gov.au/whats-happening/events-activities-and-fest
+ ivals/events-calendar/knox-carols-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:wyndham-carols@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Wyndham Carols
+LOCATION:Werribee
+DESCRIPTION:Sat 12 Dec Sat 12 Dec\, gates 5pm\, Werribee Park Great Lawn. 
+ Adult $25\, concession and companion $18\, under 12 free. Check the offic
+ ial page before you go.
+URL:https://wyndhamcarols.org.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:casey-carols-and-bayside-carols@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261219
+SUMMARY:Casey Carols and Bayside Carols
+LOCATION:Casey\, and Dendy Park\, Brighton East
+DESCRIPTION:Tue 8 Dec and Fri 18 Dec From secondary listings\, confirm on 
+ the council site first: Casey Carols Fri 18 Dec\, Bayside Carols Tue 8 De
+ c at Dendy Park. Check the official page before you go.
+URL:https://www.casey.vic.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:whittlesea-carols-by-candlelight@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Whittlesea Carols by Candlelight
+LOCATION:Civic Centre Lawns\, South Morang
+DESCRIPTION:Fri 11 Dec Free Fri 11 Dec\, 6 to 9pm. Santa at 8pm. Auslan in
+ terpreters for the whole concert. Moves indoors to PRACC if the weather t
+ urns. Check the official page before you go.
+URL:https://www.whittlesea.vic.gov.au/Things-to-see-and-do/Events/Events-c
+ alendar/Carols-by-Candlelight
+END:VEVENT
+BEGIN:VEVENT
+UID:the-boulevard-christmas-lights@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261225
+SUMMARY:The Boulevard Christmas Lights
+LOCATION:The Boulevard\, Ivanhoe
+DESCRIPTION:18 to 24 Dec\, 7:30 to 11pm Free Footpath suits wheelchairs bu
+ t gets very crowded at peak. Buses 546 and 548 stop near the eastern end.
+  Go early in the week for a quieter walk. Check the official page before 
+ you go.
+URL:https://www.banyule.vic.gov.au/Events-activities/Whats-on/Community-ev
+ ents/The-Boulevard-Christmas-lights
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-sounds@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270214
+SUMMARY:Summer Sounds
+LOCATION:Parks around Hobsons Bay
+DESCRIPTION:Sat 23 Jan and Sat 13 Feb Free Free outdoor live music\, no bo
+ oking. Bring your own food. Check the official page before you go.
+URL:https://www.hobsonsbay.vic.gov.au/Community/Arts-events-and-culture/Ev
+ ents-and-festivals/Major-events-and-festivals/Summer-events/Summer-Sounds
+END:VEVENT
+BEGIN:VEVENT
+UID:carols-at-como-park@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;TZID=Australia/Melbourne:20261213T193000
+DTEND;TZID=Australia/Melbourne:20261213T213000
+SUMMARY:Carols at Como Park
+LOCATION:Como Park\, South Yarra
+DESCRIPTION:Sun 13 Dec\, 7:30 to 9:30pm Free Food trucks and fireworks at 
+ the end\, so plan for noise. Check the official page before you go.
+URL:https://www.stonnington.vic.gov.au/Whats-On/Upcoming-events/Carols-at-
+ Como-Park-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:frankston-waterfront-festival@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+SUMMARY:Frankston Waterfront Festival
+LOCATION:Frankston Waterfront
+DESCRIPTION:Fri 5 and Sat 6 Feb Free Live music and food on the waterfront
+ . Fireworks 9:15pm Saturday. Check the official page before you go.
+URL:https://www.imaginefrankston.com.au/Visit/Events/Waterfront-Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:queen-vic-market-christmas-night-market@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261217
+SUMMARY:Queen Vic Market Christmas Night Market
+LOCATION:CBD
+DESCRIPTION:Wednesdays 9 and 16 Dec Wednesdays 9 and 16 Dec\, 5 to 10pm. F
+ ree entry\, crowded after 6:30pm. Check the official page before you go.
+URL:https://whatson.melbourne.vic.gov.au/things-to-do/the-christmas-night-
+ market
+END:VEVENT
+BEGIN:VEVENT
+UID:prahran-mission-christmas-day-lunch@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Prahran Mission Christmas Day Lunch
+LOCATION:Malvern Town Hall
+DESCRIPTION:Fri 25 Dec Malvern Town Hall: a large free lunch in past years
+ . Confirm it is running in 2026 and whether booking is needed. Check the 
+ official page before you go.
+URL:https://www.givenow.com.au/prahranmissionchristmas
+END:VEVENT
+BEGIN:VEVENT
+UID:frankston-life-community-christmas-lunch@summer-outings-guide
+DTSTAMP:20261211T105810Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Frankston Life Community Christmas Lunch
+LOCATION:Frankston
+DESCRIPTION:Fri 25 Dec Frankston Arts Centre: Friday 25 December\, 12 to 2
+ :30pm\, free. Registration opened 1 December. Check the official page bef
+ ore you go.
+URL:https://www.frankston.vic.gov.au/Things-To-Do/Whats-On/Free-Community-
+ Christmas-Lunch
+END:VEVENT
+END:VCALENDAR
