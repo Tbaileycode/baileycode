@@ -823,6 +823,38 @@ footer.bc a,footer.bc nav a{font-family:var(--body);text-transform:none;letter-s
 .sharebar .sb-msg:empty{display:none}
 .d-more .sb-msg{display:block;margin-top:6px}
 @media print{.sharebar{display:none}}
+/* Layout round (12 Dec): one centred column that lines up with the header, more air, clean dividers */
+@media (min-width:761px){
+  body.vjs .hero{padding:72px max(28px,calc((100% - 1200px)/2)) 56px}
+  .viewbar-in{padding-left:max(20px,calc((100% - 1200px)/2));padding-right:max(20px,calc((100% - 1200px)/2))}
+  .app{padding-left:max(20px,calc((100% - 1200px)/2));padding-right:max(20px,calc((100% - 1200px)/2));padding-top:28px}
+  body.vjs .hero h1{margin-top:6px}
+  body.vjs .hero-cta{margin-top:30px}
+  body.vjs .stats{margin-top:40px}
+  .vstart{margin-top:28px}
+  .vstart .eyebrow-n,.vstart .quick{margin-top:0}
+  .vstart .eyebrow-n{padding-top:36px;margin-top:40px;border-top:1px solid var(--line);margin-bottom:20px}
+  .vstart .quick{padding-top:36px;margin-top:40px;border-top:1px solid var(--line)}
+  .kinds{margin-top:4px}
+  .steps li{border-top:0}
+  .sharebar{margin-top:20px}
+}
+/* Top navigation (12 Dec) */
+.topnav{display:flex;gap:2px;align-items:center;margin-left:auto}
+.topnav a{font:600 15px/1 var(--body);color:var(--ink);text-decoration:none;padding:11px 12px;border-radius:999px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+.topnav a:hover{color:var(--sun);background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.topnav a[aria-current="page"]{color:var(--sun);box-shadow:inset 0 -2px 0 var(--sun);border-radius:0}
+.topnav a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.bar-in .search{flex:0 0 240px;margin-left:8px}
+.bar-in .search input{width:100%}
+@media (max-width:1240px){.bar-in .sub{display:none}}
+@media (max-width:1060px){
+  .bar-in{flex-wrap:wrap}
+  .bar-in .search{flex:1 1 200px;margin-left:auto}
+  .topnav{order:3;flex-basis:100%;margin:0 -8px;overflow-x:auto;scrollbar-width:none}
+  .topnav::-webkit-scrollbar{display:none}
+}
+@media print{.topnav{display:none}}
 
 /* views:css:end */
 </style>
@@ -834,6 +866,7 @@ footer.bc a,footer.bc nav a{font-family:var(--body);text-transform:none;letter-s
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="/">Bailey<b>Code</b></a><span class="sub">Summer Outings Guide</span>
+    <nav class="topnav" aria-label="Main"><a href="?view=finder" data-navview="finder">Things to do</a><a href="?view=map" data-navview="map">Map</a><a href="?view=calendar" data-navview="calendar">Calendar</a><a href="#transport" data-navsec="transport">Getting there</a><a href="#share" data-navsec="share">For providers</a><a href="?view=guide" data-navview="guide">Full guide</a></nav>
     <div class="search"><input id="q" type="search" placeholder="Search outings" aria-label="Search the guide" autocomplete="off"></div>
   </div>
   <nav class="chipsnav" aria-label="Sections"><a href="#top-picks">Top picks</a><a href="#calendar">Calendar</a><a href="#prices">Prices and Companion Card</a><a href="#deals">Offers and deals</a><a href="#free">Free all summer</a><a href="#sensory">Sensory-friendly</a><a href="#autism-adhd">Autism and ADHD</a><a href="#wheelchair">Wheelchair access</a><a href="#pools">Accessible pools</a><a href="#festivals">Festivals</a><a href="#expos">Expos and fan events</a><a href="#sport">Sport</a><a href="#film">Film and IMAX</a><a href="#museums">Museums and galleries</a><a href="#interests">By interest</a><a href="#regulars">Low-cost and adults</a><a href="#nye-cinemas">NYE and outdoor cinemas</a><a href="#east">Eastern suburbs</a><a href="#geelong">Geelong and coast</a><a href="#more-melbourne">More across Melbourne</a><a href="#more-areas">North, west, south-east</a><a href="#yarra-dandenongs">Yarra Valley, Dandenongs</a><a href="#hot-days">Hot days</a><a href="#transport">Transport</a><a href="#food-relief">Christmas food relief</a><a href="#workers">For support workers</a><a href="#families">For participants and families</a><a href="#share">For coordinators and providers</a><a href="#sources">Where this comes from</a></nav>
@@ -3301,7 +3334,9 @@ footer.bc a,footer.bc nav a{font-family:var(--body);text-transform:none;letter-s
   // ----- finder cards
   var PAGE=36, shown=PAGE;
   function cardHTML(e){
-    var meta=[];var w=whenText(e);if(w)meta.push('<b>'+esc(w)+'</b>');
+    var meta=[];var w=whenText(e);
+    if(e.dates&&e.dates.length>3){var nx=e.dates.filter(function(x){return x>=TODAY});w=nx.length?(nx.length+' dates, next '+fmtDay(nx[0])):w}
+    if(w)meta.push('<b>'+esc(w)+'</b>');
     meta.push(esc(e.where&&e.where.length<60?e.where:areaLabel(e)));
     if(e.cost&&e.cost!=='Check'&&!/^free\.?$/i.test(e.cost))meta.push(esc(e.cost.length>40?e.cost.slice(0,38)+'…':e.cost));
     var d=dist(e);
@@ -3542,6 +3577,22 @@ footer.bc a,footer.bc nav a{font-family:var(--body);text-transform:none;letter-s
     if(!m){m=document.createElement('span');m.className='sb-msg';m.setAttribute('role','status');near.parentNode.appendChild(m)}
     (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){m.textContent=ok}).catch(function(){m.textContent='Copy this link: '+u});
   }
+  function navMark(){var v=st.view;[].forEach.call(document.querySelectorAll('.topnav a'),function(a){var on=a.getAttribute('data-navview')===v;if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+  [].forEach.call(document.querySelectorAll('.topnav a'),function(a){
+    a.addEventListener('click',function(ev){
+      var v=a.getAttribute('data-navview'),sec=a.getAttribute('data-navsec');
+      if(sec){setTimeout(navMark,120);return}
+      ev.preventDefault();
+      var t=$('tab-'+(v||'guide'));if(t&&t.getAttribute('aria-selected')!=='true')t.click();
+      setTimeout(function(){
+        var tgt=sec?document.getElementById(sec):$('viewbar');
+        if(tgt){var y=tgt.getBoundingClientRect().top+scrollY-(sec?(($('viewbar')||{}).offsetHeight||0)+12:0);scrollTo({top:Math.max(0,y),behavior:RM?'auto':'smooth'});if(sec){tgt.setAttribute('tabindex','-1');tgt.focus({preventScroll:true})}}
+        navMark();
+      },60);
+    });
+  });
+  document.addEventListener('click',function(ev){if(ev.target.closest('.vtabs [data-view]'))setTimeout(navMark,30)});
+  navMark();
   var GURL='https://baileycode.com/summer-outings-guide';
   [].forEach.call(document.querySelectorAll('[data-shareguide]'),function(b){
     if(navigator.share)b.hidden=false;
