@@ -263,3 +263,5 @@ footer{padding:48px var(--gxr) 56px var(--gx);border-top:1px solid var(--rule);b
 .rates .wk{display:none}
 .rates caption{font-size:11px;line-height:1.5}
 }
+.rates.text td{white-space:normal}
+.rates.text tbody th{width:32%}
