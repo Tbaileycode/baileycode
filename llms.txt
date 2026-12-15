@@ -9,17 +9,18 @@
 - [Support work](https://baileycode.com/support-work): Recovery-focused, trauma-informed support work for adults with mental health conditions and NDIS participants with psychosocial disability, Melbourne.
 
 ## Guides
-- [ADHD and addiction: the link, explained](https://baileycode.com/adhd-and-addiction)
-- [NDIS terms in plain English](https://baileycode.com/ndis-plain-english)
+- [ADHD and addiction: the link, explained](https://baileycode.com/adhd-and-addiction): why ADHD and substance use problems are linked (about 21% of people in substance use treatment have ADHD, 2023 meta-analysis), why it matters in recovery, and where to start in Australia, with help contacts. Lived experience, not medical advice.
+- [NDIS terms in plain English](https://baileycode.com/ndis-plain-english): 30 NDIS terms in plain English, including the 2026 changes: new framework plans, support needs assessment, mandatory registration, NDIS Practice Standards, the Pricing Schedule and price limits. Each term has its own link.
+- [NDIS Practice Standards in plain English](https://baileycode.com/ndis-practice-standards): what the NDIS Practice Standards are, the core, supplementary and verification modules, the new supported independent living module (5A) from 1 July 2026, how verification, certification, mid-term and change of ownership audits work, registered versus unregistered providers, and confirmed, announced and proposed changes through 2027. Checked against the Rules compiled on 1 July 2026.
 - [How to become an NDIS support worker](https://baileycode.com/how-to-become-an-ndis-support-worker): step by step for Victoria in 2026: NDIS Worker Screening Check ($139.20, five years), the free Worker Orientation Module, first aid and CPR, Certificate III in Individual Support via Free TAFE, Working with Children Check, voluntary Victorian worker registration, and employee versus sole trader, including provider registration changes from 2026 to 2027.
 - [NDIS support worker pay rates 2026-27](https://baileycode.com/ndis-support-worker-pay-rates): SCHADS Award minimum hourly, casual and penalty rates, allowances (sleepover, broken shift, vehicle), the NDIS price limits providers can charge (effective 1 December 2026), and changes coming in 2027. Checked against the Fair Work pay guide and the NDIS Pricing Schedule.
-- [Melbourne summer outings guide](https://baileycode.com/summer-outings-guide): free and paid summer outings in Melbourne and Geelong for people with disability, with concession prices, Companion Card, sensory-friendly sessions and wheelchair access.
+- [Melbourne summer outings guide](https://baileycode.com/summer-outings-guide): free and paid summer outings in Melbourne and Geelong for people with disability, with concession prices, Companion Card, sensory-friendly sessions and wheelchair access. About 200 outings, December 2026 to April 2027, each linked to its official site with access details.
 
 ## Portfolio
 - [Kintsugi Studio case study](https://baileycode.com/kintsugi-studio): the full AI-native operating system Tony, a self-taught developer, designed and built from nothing for a not-for-profit storytelling charity, with trauma-informed AI governance enforced in code (Next.js, TypeScript, Supabase, Anthropic API).
 
 ## About
-- Founder: Tony Bailey, Melbourne. Graduate Certificate of Counselling (Torrens University Australia), Masters of Counselling in progress.
+- Founder: Tony Bailey OAM (Medal of the Order of Australia, 2002, for community service), Melbourne. Disability support worker. Graduate Certificate of Counselling (Torrens University Australia), Masters of Counselling in progress.
 - Podcast: Fall From Grace (https://baileycode.com/podcast)
 - Recovery app in development: https://recoverycode.app (invite only)
 - Podcast episodes: https://baileycode.com/podcast
@@ -31,3 +32,6 @@ Tony Bailey telling it how it actually went: the life before, the fall, the trut
 - [Episode 1: Clarity, Not a Cure](https://baileycode.com/podcast/episode-1-clarity-not-a-cure): a late ADHD diagnosis and years of relapse.
 - [Trailer: I'm Not Walking Away Again](https://baileycode.com/podcast/trailer-im-not-walking-away-again)
 - RSS: https://api.riverside.com/hosting/k5xF5oeL.rss
+
+## About the author and method
+- [Tony Bailey OAM](https://baileycode.com/tony-bailey): who writes the guides, how they are sourced, dated and corrected (errors fixed within 7 days).

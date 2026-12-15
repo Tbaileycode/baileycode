@@ -265,3 +265,53 @@ footer{padding:48px var(--gxr) 56px var(--gx);border-top:1px solid var(--rule);b
 }
 .rates.text td{white-space:normal}
 .rates.text tbody th{width:32%}
+/* Bailey Code guide standard components */
+.byline{font-size:15px;color:var(--ink-dim);margin-top:18px}
+.byline a{color:var(--ink-soft);border-bottom:1px solid var(--rule-strong)}
+.byline a:hover{color:var(--gold-soft)}
+.who{border:1px solid var(--rule-strong);padding:18px 22px;margin:28px 0}
+.who h2{font-size:20px !important;margin:0 0 10px !important}
+.who ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.who li{padding-left:20px;position:relative;color:var(--ink-soft)}
+.who li::before{content:"";position:absolute;left:2px;top:.7em;width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+.who a{color:var(--gold-soft)}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--rule);border:1px solid var(--rule);margin:0 0 32px}
+.dates div{background:var(--bg-card);padding:14px 16px}
+.dates b{display:block;font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dates span{font-size:15px;color:var(--ink-soft);line-height:1.45;display:block}
+@media(max-width:640px){.dates{grid-template-columns:minmax(0,1fr)}}
+.status{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:2px;margin-right:8px;vertical-align:2px}
+.st-c{background:rgba(159,194,122,.16);color:#a9cc86}
+.st-a{background:rgba(212,168,74,.16);color:var(--gold-soft)}
+.st-p{background:rgba(236,223,197,.1);color:var(--ink-soft)}
+.example{border:1px solid var(--rule-strong);background:var(--bg-card);padding:20px 22px;margin:8px 0 24px}
+.example h3{font-size:19px !important;margin:0 0 10px !important}
+.example dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;margin:0}
+.example dt{color:var(--ink-soft)}
+.example dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.example .total{border-top:1px solid var(--rule-strong);padding-top:6px}
+.helpbox{border:1px solid var(--gold-deep);background:#17120a;padding:18px 22px;margin:28px 0}
+.helpbox h2{font-size:20px !important;margin:0 0 8px !important}
+.helpbox ul{margin:0;padding-left:18px;color:var(--ink-soft)}
+.helpbox li{margin:4px 0}
+.helpbox a{color:var(--gold-soft)}
+.disclose{border:1px dashed var(--gold-deep);padding:20px 22px;margin:36px 0}
+.disclose h2{font-size:22px !important;margin:0 0 8px !important}
+.disclose p{color:var(--ink-soft)}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 8px}
+.related a{display:block;border:1px solid var(--rule-strong);padding:16px 18px;min-height:44px;color:var(--ink);transition:border-color .2s}
+.related a:hover{border-color:var(--gold)}
+.related a span{display:block;font-size:14px;color:var(--ink-dim);margin-top:4px}
+.sources li span{color:var(--ink-dim);font-size:14px}
+.made{font-size:15px;color:var(--ink-dim);margin-top:28px}
+.changelog{margin-top:10px;font-size:15px;color:var(--ink-dim)}
+.changelog summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--ink-soft)}
+.changelog ul{margin:4px 0 0;padding-left:18px}
+.myths{display:grid;gap:10px;margin:8px 0 24px}
+.myths div{border:1px solid var(--rule);padding:14px 18px}
+.myths s{color:#e0866b;display:block;margin-bottom:4px}
+.myths p{margin:0;color:var(--ink-soft)}
+.termindex{font-size:15px;line-height:2.1;color:var(--ink-dim)}
+.termindex a{color:var(--ink-soft)}
+.termindex a:hover{color:var(--gold-soft)}
+.glossary>div{scroll-margin-top:90px}
