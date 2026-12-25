@@ -59,6 +59,8 @@
       <label>I'm enquiring about
         <select name="topic" id="topic">
           <option value="ai">AI consulting for human services</option>
+          <option value="production">Podcast production</option>
+          <option value="plainsailing">Plain Sailing updates list</option>
           <option value="counselling">Counselling waitlist</option>
           <option value="support">Support work</option>
           <option value="other">Something else</option>
@@ -88,7 +90,7 @@
 (function(){
 var f=document.getElementById("enq"),st=document.getElementById("enq-status"),t=document.getElementById("topic");
 var p=new URLSearchParams(location.search).get("topic");if(p&&t.querySelector('option[value="'+p+'"]'))t.value=p;
-var labels={ai:"AI consulting",counselling:"Counselling waitlist",support:"Support work",other:"Enquiry"};
+var labels={ai:"AI consulting",production:"Podcast production",plainsailing:"Plain Sailing list",counselling:"Counselling waitlist",support:"Support work",other:"Enquiry"};
 f.addEventListener("submit",function(e){e.preventDefault();
  var d=Object.fromEntries(new FormData(f).entries());
  if(d.website)return;
@@ -108,7 +110,7 @@ f.addEventListener("submit",function(e){e.preventDefault();
 <footer>
   <div class="col-wide footer-inner">
     <div class="footer-brand">Bailey<span class="mark">Code</span></div>
-    <div class="footer-meta"><a href="/ai-consulting">AI consulting</a> &middot; <a href="/counselling">Counselling</a> &middot; <a href="/support-work">Support work</a> &middot; <a href="/adhd-and-addiction">ADHD &amp; addiction</a> &middot; <a href="/ndis-plain-english">NDIS plain English</a> &middot; <a href="/how-to-become-an-ndis-support-worker">Becoming a support worker</a> &middot; <a href="/ndis-support-worker-pay-rates">Support worker pay rates</a> &middot; <a href="/ndis-practice-standards">NDIS Practice Standards</a> &middot; <a href="/summer-outings-guide">Summer outings guide</a> &middot; Melbourne &middot; &copy; 2026 <a href="/tony-bailey">Tony Bailey OAM</a> &middot; <a href="/privacy">Privacy</a></div>
+    <div class="footer-meta"><a href="/ai-consulting">AI consulting</a> &middot; <a href="/production">Podcast production</a> &middot; <a href="/counselling">Counselling</a> &middot; <a href="/support-work">Support work</a> &middot; <a href="/adhd-and-addiction">ADHD &amp; addiction</a> &middot; <a href="/ndis-plain-english">NDIS plain English</a> &middot; <a href="/how-to-become-an-ndis-support-worker">Becoming a support worker</a> &middot; <a href="/ndis-support-worker-pay-rates">Support worker pay rates</a> &middot; <a href="/ndis-practice-standards">NDIS Practice Standards</a> &middot; <a href="/summer-outings-guide">Summer outings guide</a> &middot; Melbourne &middot; &copy; 2026 <a href="/tony-bailey">Tony Bailey OAM</a> &middot; <a href="/privacy">Privacy</a></div>
   </div>
 </footer>
 <script>
